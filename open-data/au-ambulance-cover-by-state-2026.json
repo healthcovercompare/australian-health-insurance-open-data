@@ -1,0 +1,88 @@
+{
+  "asOfDateAest": "2026-12-30",
+  "license": "CC-BY-3.0-AU",
+  "source": "Published 2026–27 Australian State & Territory Ambulance Fee Schedules",
+  "count": 8,
+  "rows": [
+    {
+      "as_of_date_aest": "2026-12-30",
+      "state": "NSW",
+      "provider": "NSW Ambulance",
+      "model": "User-Pays (PHI Recommended)",
+      "resident_emergency_fee": "$483 + $4.36/km",
+      "state_subscription_single_aud": "None",
+      "state_subscription_family_aud": "None",
+      "concession_exempt_in_state": "Yes (PCC, HCC, CSHC)"
+    },
+    {
+      "as_of_date_aest": "2026-12-30",
+      "state": "VIC",
+      "provider": "Ambulance Victoria",
+      "model": "State Subscription + PHI",
+      "resident_emergency_fee": "$1,477 metro / $2,179 regional flat",
+      "state_subscription_single_aud": 56.47,
+      "state_subscription_family_aud": 112.95,
+      "concession_exempt_in_state": "Yes (PCC, HCC; not CSHC-only)"
+    },
+    {
+      "as_of_date_aest": "2026-12-30",
+      "state": "QLD",
+      "provider": "Queensland Ambulance Service",
+      "model": "State-Funded Free",
+      "resident_emergency_fee": "$0 (State-Funded Australia-wide)",
+      "state_subscription_single_aud": 0,
+      "state_subscription_family_aud": 0,
+      "concession_exempt_in_state": "All permanent QLD residents"
+    },
+    {
+      "as_of_date_aest": "2026-12-30",
+      "state": "WA",
+      "provider": "St John WA",
+      "model": "User-Pays (PHI Recommended)",
+      "resident_emergency_fee": "$1,309 flat emergency",
+      "state_subscription_single_aud": "Country WA only",
+      "state_subscription_family_aud": "Country WA only",
+      "concession_exempt_in_state": "Free 65+ pensioners; 50% discount 65+ non-pensioners"
+    },
+    {
+      "as_of_date_aest": "2026-12-30",
+      "state": "SA",
+      "provider": "SA Ambulance Service",
+      "model": "State Subscription + PHI",
+      "resident_emergency_fee": "$1,247 + $7.15/km",
+      "state_subscription_single_aud": 106,
+      "state_subscription_family_aud": 211,
+      "concession_exempt_in_state": "Discounted sub ($63.50 single / $126 family)"
+    },
+    {
+      "as_of_date_aest": "2026-12-30",
+      "state": "TAS",
+      "provider": "Ambulance Tasmania",
+      "model": "State-Funded Free",
+      "resident_emergency_fee": "$0 in TAS (5 reciprocal states; excl. QLD/SA)",
+      "state_subscription_single_aud": 0,
+      "state_subscription_family_aud": 0,
+      "concession_exempt_in_state": "All TAS residents inside TAS"
+    },
+    {
+      "as_of_date_aest": "2026-12-30",
+      "state": "ACT",
+      "provider": "ACT Ambulance Service",
+      "model": "User-Pays (PHI Recommended)",
+      "resident_emergency_fee": "$1,180 (+$15/km outside ACT)",
+      "state_subscription_single_aud": "None (PHI Levy)",
+      "state_subscription_family_aud": "None (PHI Levy)",
+      "concession_exempt_in_state": "Most ACT PCC & HCC holders"
+    },
+    {
+      "as_of_date_aest": "2026-12-30",
+      "state": "NT",
+      "provider": "St John Ambulance NT",
+      "model": "State Subscription + PHI",
+      "resident_emergency_fee": "$1,133 incl. 10km (+$6.50/km)",
+      "state_subscription_single_aud": 151,
+      "state_subscription_family_aud": 175,
+      "concession_exempt_in_state": "Local NT PCC & HCC entitlements"
+    }
+  ]
+}
