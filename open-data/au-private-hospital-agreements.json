@@ -1,11 +1,11 @@
 {
-  "asOfDateAest": "2026-12-30",
+  "asOfDateAest": "2026-12-31",
   "license": "CC-BY-3.0-AU",
   "source": "PrivateHealth.gov.au PHIS Agreement Hospitals",
   "count": 23,
   "rows": [
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "nsw-st-vincents-private",
       "hospital_name": "St Vincent's Private Hospital Sydney",
       "suburb": "Darlinghurst",
@@ -17,7 +17,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|NIB|QAN|ING|AAM|API|SUN|REA|ASN|PRC|GUH|HBF|SEU|GMH|FRK|AUF|AIA|WFD|LHS|PPL|SLK|HPA|PHX|MHF|QCH|HIF|HCI|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "nsw-north-shore-private",
       "hospital_name": "North Shore Private Hospital",
       "suburb": "St Leonards",
@@ -29,7 +29,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|NIB|QAN|ING|AAM|API|SUN|REA|ASN|PRC|GUH|HBF|SEU|GMH|FRK|AUF|AIA|WFD|LHS|PPL|SLK|HPA|PHX|MHF|QCH|HIF|HCI|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "nsw-mater-sydney",
       "hospital_name": "Mater Hospital Sydney",
       "suburb": "North Sydney",
@@ -41,7 +41,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|HBF|SEU|GMH|FRK|AUF|WFD|LHS|PPL|SLK|PHX|MHF|QCH|HIF|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "nsw-norwest-private",
       "hospital_name": "Norwest Private Hospital",
       "suburb": "Bella Vista",
@@ -53,7 +53,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|NIB|QAN|ING|AAM|API|SUN|REA|ASN|PRC|GUH|HBF|SEU|GMH|FRK|AUF|AIA|WFD|LHS|PPL|SLK|HPA|PHX|MHF|QCH|HIF|HCI|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "nsw-newcastle-private",
       "hospital_name": "Newcastle Private Hospital",
       "suburb": "New Lambton Heights",
@@ -65,7 +65,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|NIB|QAN|ING|AAM|API|SUN|REA|ASN|PRC|GUH|HBF|SEU|GMH|FRK|AUF|AIA|WFD|PPL|PHX|HIF|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "vic-epworth-richmond",
       "hospital_name": "Epworth Richmond",
       "suburb": "Richmond",
@@ -77,7 +77,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|NIB|QAN|ING|AAM|API|SUN|REA|ASN|PRC|GUH|HBF|SEU|GMH|FRK|AUF|AIA|WFD|LHS|PPL|SLK|HPA|PHX|MHF|QCH|HIF|HCI|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "vic-cabrini-malvern",
       "hospital_name": "Cabrini Malvern",
       "suburb": "Malvern",
@@ -89,7 +89,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|HBF|SEU|GMH|FRK|AUF|WFD|LHS|PPL|SLK|HPA|PHX|MHF|HIF|HCI|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "vic-st-vincents-melbourne",
       "hospital_name": "St Vincent's Private Hospital Fitzroy",
       "suburb": "Fitzroy",
@@ -101,7 +101,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|NIB|QAN|ING|AAM|API|SUN|REA|ASN|PRC|GUH|HBF|SEU|GMH|FRK|AUF|AIA|WFD|LHS|PPL|SLK|HPA|PHX|MHF|QCH|HIF|HCI|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "vic-holmesglen-private",
       "hospital_name": "Holmesglen Private Hospital",
       "suburb": "Moorabbin",
@@ -113,7 +113,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|NIB|QAN|ING|AAM|API|SUN|REA|ASN|PRC|GUH|HBF|SEU|GMH|FRK|AUF|AIA|LHS|PPL|MHF|HIF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|CBH|TUH|UNH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "qld-greenslopes-private",
       "hospital_name": "Greenslopes Private Hospital",
       "suburb": "Greenslopes",
@@ -125,7 +125,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|NIB|QAN|ING|AAM|API|SUN|REA|ASN|PRC|GUH|HBF|SEU|GMH|FRK|AUF|AIA|WFD|LHS|PPL|SLK|HPA|PHX|MHF|QCH|HIF|HCI|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "qld-wesley-brisbane",
       "hospital_name": "The Wesley Hospital",
       "suburb": "Auchenflower",
@@ -137,7 +137,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|NIB|QAN|ING|AAM|API|SUN|REA|ASN|PRC|GUH|HBF|SEU|GMH|FRK|AUF|AIA|WFD|LHS|PPL|SLK|HPA|PHX|MHF|QCH|HIF|HCI|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "qld-mater-private-brisbane",
       "hospital_name": "Mater Private Hospital Brisbane",
       "suburb": "South Brisbane",
@@ -149,7 +149,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|HBF|SEU|GMH|FRK|AUF|WFD|PPL|PHX|QCH|HIF|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "qld-john-flynn-private",
       "hospital_name": "John Flynn Private Hospital",
       "suburb": "Tugun",
@@ -161,7 +161,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|NIB|QAN|ING|AAM|API|SUN|REA|ASN|PRC|GUH|HBF|SEU|GMH|FRK|AUF|AIA|WFD|LHS|PPL|SLK|HPA|PHX|MHF|QCH|HIF|HCI|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "wa-st-john-subiaco",
       "hospital_name": "St John of God Subiaco Hospital",
       "suburb": "Subiaco",
@@ -173,7 +173,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|NIB|QAN|ING|AAM|API|SUN|REA|ASN|PRC|GUH|HBF|SEU|GMH|FRK|AUF|AIA|WFD|LHS|PPL|SLK|HPA|PHX|MHF|QCH|HIF|HCI|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "wa-hollywood-private",
       "hospital_name": "Hollywood Private Hospital",
       "suburb": "Nedlands",
@@ -185,7 +185,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|NIB|QAN|ING|AAM|API|SUN|REA|ASN|PRC|GUH|HBF|SEU|GMH|FRK|AUF|AIA|WFD|LHS|PPL|SLK|HPA|PHX|MHF|QCH|HIF|HCI|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "wa-mount-hospital",
       "hospital_name": "Mount Hospital Perth",
       "suburb": "Perth",
@@ -197,7 +197,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|HBF|SEU|GMH|FRK|AUF|WFD|PPL|HIF|CBC|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "sa-calvary-adelaide",
       "hospital_name": "Calvary Adelaide Hospital",
       "suburb": "Adelaide",
@@ -209,7 +209,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|NIB|QAN|ING|AAM|API|SUN|REA|ASN|PRC|GUH|HBF|SEU|GMH|FRK|AUF|AIA|WFD|LHS|PPL|SLK|HPA|PHX|MHF|QCH|HIF|HCI|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "sa-ashford-hospital",
       "hospital_name": "Ashford Hospital",
       "suburb": "Ashford",
@@ -221,7 +221,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|HBF|SEU|GMH|FRK|AUF|WFD|PPL|HPA|PHX|MHF|HIF|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "tas-calvary-lenah-valley",
       "hospital_name": "Calvary Lenah Valley Hospital",
       "suburb": "Lenah Valley",
@@ -233,7 +233,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|NIB|QAN|ING|AAM|API|SUN|REA|ASN|PRC|GUH|HBF|SEU|GMH|FRK|AUF|AIA|WFD|LHS|PPL|SLK|HPA|PHX|MHF|QCH|HIF|HCI|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "tas-hobart-private",
       "hospital_name": "Hobart Private Hospital",
       "suburb": "Hobart",
@@ -245,7 +245,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|HBF|SEU|GMH|FRK|AUF|WFD|LHS|PPL|SLK|HPA|PHX|MHF|QCH|HIF|HCI|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "act-calvary-bruce",
       "hospital_name": "Calvary Bruce Private Hospital",
       "suburb": "Bruce",
@@ -257,7 +257,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|NIB|QAN|ING|AAM|API|SUN|REA|ASN|PRC|GUH|HBF|SEU|GMH|FRK|AUF|AIA|WFD|LHS|PPL|SLK|HPA|PHX|MHF|QCH|HIF|HCI|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "act-national-capital",
       "hospital_name": "National Capital Private Hospital",
       "suburb": "Garran",
@@ -269,7 +269,7 @@
       "contracted_fund_codes": "MBP|AHM|BUP|HCF|RTH|NIB|QAN|ING|AAM|API|SUN|REA|ASN|PRC|GUH|HBF|SEU|GMH|FRK|AUF|AIA|WFD|LHS|PPL|SLK|HPA|PHX|MHF|QCH|HIF|HCI|OMF|CBC|TRH|DEF|NAV|POL|ESH|TFH|UNI|NMH|DOC|CBH|TUH|UNH|ACA|RBH"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "hospital_id": "nt-darwin-private",
       "hospital_name": "Darwin Private Hospital",
       "suburb": "Tiwi",

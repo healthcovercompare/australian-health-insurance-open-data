@@ -1,11 +1,11 @@
 {
-  "asOfDateAest": "2026-12-30",
+  "asOfDateAest": "2026-12-31",
   "license": "CC-BY-3.0-AU",
   "source": "Indicative 2026 published Australian OSHC & OVHC schedules, Australian Government OSHC Deed (effective 1 July 2025 / 1 July 2026 Clause 16.1), and Department of Home Affairs Condition 8501 guidelines.",
   "count": 12,
   "rows": [
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "category": "OSHC (Student Visa 500)",
       "provider_id": "ALZ_OSHC",
       "brand_name": "Allianz Care Australia",
@@ -23,7 +23,7 @@
       "official_url": "https://www.allianzcare.com.au/en/visas/student-visa-oshc.html"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "category": "OSHC (Student Visa 500)",
       "provider_id": "AHM_OSHC",
       "brand_name": "ahm OSHC",
@@ -41,7 +41,7 @@
       "official_url": "https://www.ahmoshc.com.au/"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "category": "OSHC (Student Visa 500)",
       "provider_id": "NIB_OSHC",
       "brand_name": "nib OSHC",
@@ -59,7 +59,7 @@
       "official_url": "https://www.nib.com.au/overseas-students"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "category": "OSHC (Student Visa 500)",
       "provider_id": "BUP_OSHC",
       "brand_name": "Bupa OSHC",
@@ -77,7 +77,7 @@
       "official_url": "https://www.bupa.com.au/health-insurance/oshc"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "category": "OSHC (Student Visa 500)",
       "provider_id": "MBP_OSHC",
       "brand_name": "Medibank OSHC",
@@ -95,7 +95,7 @@
       "official_url": "https://www.medibank.com.au/overseas-health-insurance/oshc/"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "category": "OVHC (Working / Graduate / Visitor)",
       "provider_id": "WFD_OVHC",
       "brand_name": "Westfund OVHC",
@@ -113,7 +113,7 @@
       "official_url": "https://www.westfund.com.au/health-insurance/westfund-overseas-visitor-health-cover/"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "category": "OVHC (Working / Graduate / Visitor)",
       "provider_id": "NIB_OVHC",
       "brand_name": "nib / IMAN OVHC",
@@ -131,7 +131,7 @@
       "official_url": "https://www.nib.com.au/overseas-visitors"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "category": "OVHC (Working / Graduate / Visitor)",
       "provider_id": "ALZ_OVHC",
       "brand_name": "Allianz Care OVHC",
@@ -149,7 +149,7 @@
       "official_url": "https://www.allianzcare.com.au/en/visas/visitors-visa-ovhc.html"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "category": "OVHC (Working / Graduate / Visitor)",
       "provider_id": "AIA_OVHC",
       "brand_name": "AIA Health OVHC",
@@ -167,7 +167,7 @@
       "official_url": "https://health.aia.com.au/international/overseas-visitors-health-cover"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "category": "OVHC (Working / Graduate / Visitor)",
       "provider_id": "HCF_OVHC",
       "brand_name": "HCF OVHC",
@@ -185,7 +185,7 @@
       "official_url": "https://www.hcf.com.au/"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "category": "OVHC (Working / Graduate / Visitor)",
       "provider_id": "BUP_OVHC",
       "brand_name": "Bupa OVHC",
@@ -203,7 +203,7 @@
       "official_url": "https://www.bupa.com.au/health-insurance/cover/overseas-visitors"
     },
     {
-      "as_of_date_aest": "2026-12-30",
+      "as_of_date_aest": "2026-12-31",
       "category": "OVHC (Working / Graduate / Visitor)",
       "provider_id": "MBP_OVHC",
       "brand_name": "Medibank OVHC",

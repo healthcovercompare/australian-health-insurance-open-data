@@ -1,8 +1,8 @@
 {
-  "asOfDateAest": "2026-12-30",
+  "asOfDateAest": "2026-12-31",
   "license": "https://creativecommons.org/licenses/by/3.0/au/",
   "sourceAttribution": "Derived from official Australian Government Private Health Information Statements (data.gov.au / PrivateHealth.gov.au), PHIO State of the Health Funds, 2026–27 ATO thresholds, MBS Online (Jul / Nov 2026), Services Australia 2027 Medicare & PBS Safety Net thresholds, Department of Health Bulk Billing & 137 UCC directories, state ambulance fee schedules, and published 2026 Australian OSHC/OVHC schedules.",
-  "activeOffersCount": 14,
+  "activeOffersCount": 13,
   "datasets": [
     {
       "id": "au-47-health-funds-2026",
@@ -40,7 +40,7 @@
       "id": "au-active-health-insurance-deals",
       "title": "Live Australian Health Insurance Sign-Up Deals, Points & Wait Waivers",
       "description": "Daily-pruned sign-up offers with Year-1 vs. Year-2 split-year flags, hold days, underwriter exclusion group, gift card AUD, and Flights vs. Gift Card points valuations.",
-      "rowCount": 14,
+      "rowCount": 13,
       "csvPath": "/open-data/au-active-health-insurance-deals.csv",
       "jsonPath": "/open-data/au-active-health-insurance-deals.json"
     },

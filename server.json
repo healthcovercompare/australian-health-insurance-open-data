@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "au.com.healthcovercompare/health-cover-au",
-  "title": "HealthCoverCompare Australia (47 Health Funds, Medicare & Surgery MCP)",
-  "description": "Free, zero-auth Australian private health insurance, 2026-27 ATO MLS & rebate, MBS Online Medicare, OSHC/OVHC visa, and surgery out-of-pocket MCP server (12 deterministic tools).",
+  "title": "HealthCoverCompare Australia",
+  "description": "Free Australian health insurance (47 funds), ATO MLS, Medicare MBS, OSHC & surgery MCP (12 tools).",
   "websiteUrl": "https://healthcovercompare.com.au",
   "repository": {
     "url": "https://github.com/contentsirohi-sys/australian-health-insurance-open-data",

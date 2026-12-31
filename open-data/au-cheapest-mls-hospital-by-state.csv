@@ -1,9 +1,9 @@
 as_of_date_aest,state,fund_code,fund_name,policy_id,policy_name,tier,rebate_tier_applied,pre_rebate_single_annual_aud,net_ongoing_tier1_rebate_annual_aud,net_ongoing_base_rebate_annual_aud,year1_net_with_promo_annual_aud,active_weeks_free,mls_tier1_threshold_single_aud,mls_tier1_tax_at_105k_aud,savings_vs_105k_mls_aud
-2026-12-30,NSW,FRK,Frank Health Insurance,nsw-frk-basic-plus-hosp,Basic Plus Hospital,Basic+,Tier 1 (16.079%),1188,997,901,920,4,105000,1050,130
-2026-12-30,VIC,FRK,Frank Health Insurance,vic-frk-basic-plus-hosp,Basic Plus Hospital,Basic+,Tier 1 (16.079%),1170,982,888,906,4,105000,1050,144
-2026-12-30,QLD,FRK,Frank Health Insurance,qld-frk-basic-plus-hosp,Basic Plus Hospital,Basic+,Tier 1 (16.079%),1146,962,870,888,4,105000,1050,162
-2026-12-30,WA,FRK,Frank Health Insurance,wa-frk-basic-plus-hosp,Basic Plus Hospital,Basic+,Tier 1 (16.079%),1051,882,798,814,4,105000,1050,236
-2026-12-30,SA,FRK,Frank Health Insurance,sa-frk-basic-plus-hosp,Basic Plus Hospital,Basic+,Tier 1 (16.079%),1099,922,834,851,4,105000,1050,199
-2026-12-30,TAS,SLK,St.LukesHealth,tas-slk-basic-plus-hosp,Basic Plus Hospital Core,Basic+,Tier 1 (16.079%),1045,877,793,877,0,105000,1050,173
-2026-12-30,ACT,FRK,Frank Health Insurance,act-frk-basic-plus-hosp,Basic Plus Hospital,Basic+,Tier 1 (16.079%),1188,997,901,920,4,105000,1050,130
-2026-12-30,NT,FRK,Frank Health Insurance,nt-frk-basic-plus-hosp,Basic Plus Hospital,Basic+,Tier 1 (16.079%),1016,853,771,787,4,105000,1050,263
+2026-12-31,NSW,FRK,Frank Health Insurance,nsw-frk-basic-plus-hosp,Basic Plus Hospital,Basic+,Tier 1 (16.079%),1188,997,901,920,4,105000,1050,130
+2026-12-31,VIC,FRK,Frank Health Insurance,vic-frk-basic-plus-hosp,Basic Plus Hospital,Basic+,Tier 1 (16.079%),1170,982,888,906,4,105000,1050,144
+2026-12-31,QLD,FRK,Frank Health Insurance,qld-frk-basic-plus-hosp,Basic Plus Hospital,Basic+,Tier 1 (16.079%),1146,962,870,888,4,105000,1050,162
+2026-12-31,WA,FRK,Frank Health Insurance,wa-frk-basic-plus-hosp,Basic Plus Hospital,Basic+,Tier 1 (16.079%),1051,882,798,814,4,105000,1050,236
+2026-12-31,SA,FRK,Frank Health Insurance,sa-frk-basic-plus-hosp,Basic Plus Hospital,Basic+,Tier 1 (16.079%),1099,922,834,851,4,105000,1050,199
+2026-12-31,TAS,SLK,St.LukesHealth,tas-slk-basic-plus-hosp,Basic Plus Hospital Core,Basic+,Tier 1 (16.079%),1045,877,793,877,0,105000,1050,173
+2026-12-31,ACT,FRK,Frank Health Insurance,act-frk-basic-plus-hosp,Basic Plus Hospital,Basic+,Tier 1 (16.079%),1188,997,901,920,4,105000,1050,130
+2026-12-31,NT,FRK,Frank Health Insurance,nt-frk-basic-plus-hosp,Basic Plus Hospital,Basic+,Tier 1 (16.079%),1016,853,771,787,4,105000,1050,263

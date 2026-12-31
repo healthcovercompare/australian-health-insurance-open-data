@@ -1,0 +1,89 @@
+{
+  "profile": "tabular-data-package",
+  "name": "australian-health-insurance-and-medicare-open-data",
+  "title": "Australian Private Health Insurance (47 Funds), ATO MLS, Medicare MBS & OSHC Open Datasets",
+  "description": "Derived from official Australian Government Private Health Information Statements (data.gov.au / PrivateHealth.gov.au), PHIO State of the Health Funds, 2026–27 ATO thresholds, MBS Online (Jul / Nov 2026), Services Australia 2027 Medicare & PBS Safety Net thresholds, Department of Health Bulk Billing & 137 UCC directories, state ambulance fee schedules, and published 2026 Australian OSHC/OVHC schedules.",
+  "homepage": "https://healthcovercompare.com.au/open-data/",
+  "version": "2026-12-31",
+  "created": "2026-12-31",
+  "licenses": [
+    {
+      "name": "CC-BY-3.0-AU",
+      "title": "Creative Commons Attribution 3.0 Australia",
+      "path": "https://creativecommons.org/licenses/by/3.0/au/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "HealthCoverCompare Australia Research Team",
+      "role": "publisher",
+      "path": "https://healthcovercompare.com.au/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "au-47-health-funds-2026",
+      "title": "All 47 Australian Health Fund Brands — PHIO Payouts, Complaints & 2026 Rate Rises",
+      "description": "Complete 47-brand Australian health insurer scorecard with underwriter mapping, member-owned NFP status, benefits paid back %, no-gap medical %, Ombudsman complaint ratio, and 1 April 2026 premium rises.",
+      "path": "open-data/au-47-health-funds-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "au-white-label-health-funds-2026",
+      "title": "All 17 Australian White-Label Health Insurance Brands Unmasked",
+      "description": "Maps every white-label Australian health fund brand (ahm, Qantas, ING, AAMI, Apia, Suncorp, Real, Australian Seniors, Priceline, GU Health, Frank, see-u, RT Health, etc.) to its true APRA underwriter.",
+      "path": "open-data/au-white-label-health-funds-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "au-cheapest-mls-hospital-by-state",
+      "title": "Cheapest MLS-Exempt Australian Hospital Cover by State (2026–27 ATO Tier 1)",
+      "description": "Daily-refreshed lowest Year-1 net and ongoing post-rebate Basic/Basic+ Hospital policy in NSW, VIC, QLD, WA, SA, TAS, ACT, and NT using 2026–27 ATO Tier 1 (16.079%) rebate applied for $105k+ MLS earners ($210k+ families).",
+      "path": "open-data/au-cheapest-mls-hospital-by-state.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "au-private-hospital-agreements",
+      "title": "Australian Private Hospital Insurer Agreements Matrix",
+      "description": "Contracted health fund codes for major Australian private acute and day hospitals across states.",
+      "path": "open-data/au-private-hospital-agreements.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "au-active-health-insurance-deals",
+      "title": "Live Australian Health Insurance Sign-Up Deals, Points & Wait Waivers",
+      "description": "Daily-pruned sign-up offers with Year-1 vs. Year-2 split-year flags, hold days, underwriter exclusion group, gift card AUD, and Flights vs. Gift Card points valuations.",
+      "path": "open-data/au-active-health-insurance-deals.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "au-ambulance-cover-by-state-2026",
+      "title": "2026–27 Australian Ambulance Fees & State Subscriptions (All 8 States)",
+      "description": "Published emergency call-out fees, per-km rates, state-funded schemes (QLD & TAS), direct memberships (VIC, SA, NT), and concession exemptions across Australia.",
+      "path": "open-data/au-ambulance-cover-by-state-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "au-oshc-ovhc-visa-rates-2026",
+      "title": "2026 Australian OSHC (5 Approved Providers) & OVHC (7 Providers) Visa Health Cover Rates",
+      "description": "Published 2026 Student Visa 500 OSHC Single/Couple/Family rates, 24+ mo pregnancy wait removal, underwriter mapping, and 485/482/600/870 OVHC monthly schedules.",
+      "path": "open-data/au-oshc-ovhc-visa-rates-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "au-medicare-mbs-2027-summary",
+      "title": "2026–27 Australian Medicare MBS Rebates, 2027 Safety Nets & All 137 Urgent Care Clinics",
+      "description": "Official Jul / Nov 2026 MBS & CDBS schedule fees (90 rows), 75% inpatient rates, EMSN caps, 1 Jan 2027 Safety Nets ($617.50 OMSN / $894.70 concession / $2,804.30 general), PBS $1,816.40 ($25 frozen to 2030), CDBS $1,190, and all 137/137 verified UCC locations.",
+      "path": "open-data/au-medicare-mbs-2027-summary.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}

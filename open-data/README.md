@@ -1,6 +1,6 @@
 # HealthCoverCompare — Open Australian Health Insurance Dataset (2026–27)
 
-> Auto-updated daily (AEST: **2026-12-30**) · Derived from official Australian Government PHIS data (CC BY 3.0 AU), PHIO performance benchmarks, and 2026–27 ATO rebate/MLS thresholds.
+> Auto-updated daily (AEST: **2026-12-31**) · Derived from official Australian Government PHIS data (CC BY 3.0 AU), PHIO performance benchmarks, and 2026–27 ATO rebate/MLS thresholds.
 > Live interactive calculators & MCP API: https://healthcovercompare.com.au/open-data/
 
 ## Cheapest Complying MLS Hospital Cover by State (Single, 2026–27 ATO Tier 1 16.079% Rebate for $105k+ MLS Earners)
@@ -43,7 +43,7 @@
 - **All 17 Australian White-Label Health Insurance Brands Unmasked**: [CSV](https://healthcovercompare.com.au/open-data/au-white-label-health-funds-2026.csv) · [JSON](https://healthcovercompare.com.au/open-data/au-white-label-health-funds-2026.json) (17 rows)
 - **Cheapest MLS-Exempt Australian Hospital Cover by State (2026–27 ATO Tier 1)**: [CSV](https://healthcovercompare.com.au/open-data/au-cheapest-mls-hospital-by-state.csv) · [JSON](https://healthcovercompare.com.au/open-data/au-cheapest-mls-hospital-by-state.json) (8 rows)
 - **Australian Private Hospital Insurer Agreements Matrix**: [CSV](https://healthcovercompare.com.au/open-data/au-private-hospital-agreements.csv) · [JSON](https://healthcovercompare.com.au/open-data/au-private-hospital-agreements.json) (23 rows)
-- **Live Australian Health Insurance Sign-Up Deals, Points & Wait Waivers**: [CSV](https://healthcovercompare.com.au/open-data/au-active-health-insurance-deals.csv) · [JSON](https://healthcovercompare.com.au/open-data/au-active-health-insurance-deals.json) (14 rows)
+- **Live Australian Health Insurance Sign-Up Deals, Points & Wait Waivers**: [CSV](https://healthcovercompare.com.au/open-data/au-active-health-insurance-deals.csv) · [JSON](https://healthcovercompare.com.au/open-data/au-active-health-insurance-deals.json) (13 rows)
 - **2026–27 Australian Ambulance Fees & State Subscriptions (All 8 States)**: [CSV](https://healthcovercompare.com.au/open-data/au-ambulance-cover-by-state-2026.csv) · [JSON](https://healthcovercompare.com.au/open-data/au-ambulance-cover-by-state-2026.json) (8 rows)
 - **2026 Australian OSHC (5 Approved Providers) & OVHC (7 Providers) Visa Health Cover Rates**: [CSV](https://healthcovercompare.com.au/open-data/au-oshc-ovhc-visa-rates-2026.csv) · [JSON](https://healthcovercompare.com.au/open-data/au-oshc-ovhc-visa-rates-2026.json) (12 rows)
 - **2026–27 Australian Medicare MBS Rebates, 2027 Safety Nets & All 137 Urgent Care Clinics**: [CSV](https://healthcovercompare.com.au/open-data/au-medicare-mbs-2027-summary.csv) · [JSON](https://healthcovercompare.com.au/open-data/au-medicare-mbs-2027-summary.json) (90 rows)

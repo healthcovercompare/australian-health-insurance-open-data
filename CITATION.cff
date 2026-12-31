@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Australian Private Health Insurance (47 Funds), 2026-27 ATO MLS, Medicare MBS & OSHC Open Datasets"
+message: "If you use these datasets, tools, or benchmarks in research or journalism, please cite HealthCoverCompare Australia as below."
+type: dataset
+authors:
+  - name: "HealthCoverCompare Australia Research Team"
+    website: "https://healthcovercompare.com.au/"
+repository-code: "https://github.com/contentsirohi-sys/australian-health-insurance-open-data"
+url: "https://healthcovercompare.com.au/open-data/"
+license: CC-BY-4.0
+version: "2026-12-31"
+date-released: "2026-12-31"
+keywords:
+  - "australia"
+  - "health-insurance"
+  - "medicare"
+  - "mbs"
+  - "medicare-levy-surcharge"
+  - "oshc"
+  - "open-data"

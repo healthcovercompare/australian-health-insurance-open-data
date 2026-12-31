@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "healthcovercompare-au": {
+      "type": "streamable-http",
+      "url": "https://healthcovercompare.com.au/api/mcp"
+    }
+  }
+}
