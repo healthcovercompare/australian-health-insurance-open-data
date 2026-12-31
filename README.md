@@ -6,6 +6,8 @@
 [![Glama MCP](https://img.shields.io/badge/Glama_MCP-au.com.healthcovercompare-0E7A4B?style=flat-square)](https://glama.ai/mcp/connectors/au.com.healthcovercompare/health-cover-au)
 [![Live Explorer](https://img.shields.io/badge/GitHub_Pages-Live_Sandbox-0B6B6B?style=flat-square)](https://contentsirohi-sys.github.io/australian-health-insurance-open-data/)
 [![Post-Quantum Verified](https://img.shields.io/badge/Integrity-ML--DSA--65_%2B_SHA3--256-0B6B6B?style=flat-square)](https://healthcovercompare.com.au/.well-known/pq-integrity.json)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-healthcovercompare-australian-health-insurance-open-data-0097b0d5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-healthcovercompare-australian-health-insurance-open-data-0097b0d5)
+
 
 Independent, machine-readable Australian health cover datasets and a **free, zero-authentication Remote MCP Server** published by **[HealthCoverCompare](https://healthcovercompare.com.au/)** — covering all **47 Australian health funds** (30 APRA-registered insurers + 17 white-label brands unmasked to their underwriters), **2026–27 ATO Medicare Levy Surcharge & Rebate tiers**, **1 Jul 2026 MBS Online rebates**, **1 Jan 2027 Extended Medicare Safety Net thresholds**, **137 $0 Medicare Urgent Care Clinics**, **5 approved OSHC & 7 OVHC visa cover insurers**, and **20 private vs public surgery out-of-pocket benchmarks**.
 
