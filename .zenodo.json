@@ -1,53 +1,53 @@
 {
+  "title": "Australian Private Health Insurance (47 Funds), 272 Declared Private Hospitals, 2027 5-Digit Surgical MBS & Medicare Open Datasets",
   "upload_type": "dataset",
-  "title": "Australian Private Health Insurance (47 Funds), 2026-27 ATO MLS, Medicare MBS & OSHC Open Datasets",
-  "license": "cc-by-4.0",
+  "publication_date": "2027-01-01",
+  "version": "2027-01-01",
+  "license": "cc-by-3.0-au",
+  "access_right": "open",
+  "language": "eng",
   "creators": [
     {
       "name": "HealthCoverCompare Australia Research Team",
-      "affiliation": "HealthCoverCompare Australia"
+      "affiliation": "HealthCoverCompare Australia (healthcovercompare.com.au)"
     }
   ],
-  "description": "<p>Longitudinal, machine-readable Australian health insurance and Medicare open datasets covering all 47 Australian health fund brands (30 APRA-registered insurers and 17 white-label brands unmasked to their true underwriters), 2026-27 ATO Medicare Levy Surcharge (MLS) and Private Health Insurance Rebate tiers, 90 verified 2026-27 Medicare Benefits Schedule (MBS) items, 1 January 2027 Extended Medicare Safety Net thresholds, 8-state ambulance rules, private hospital agreements, and 12 OSHC/OVHC visa health cover providers.</p><p>Compiled and maintained by <a href=\"https://healthcovercompare.com.au/\">HealthCoverCompare Australia</a>. Interactive methodology, live calculators, and daily updates: <a href=\"https://healthcovercompare.com.au/open-data/\">https://healthcovercompare.com.au/open-data/</a>.</p>",
+  "description": "<p>Daily Creative Commons Attribution 3.0 Australia (CC BY 3.0 AU) open CSV and JSON datasets covering all <strong>47 Australian health funds</strong> (30 APRA underwriters + 17 white-label brands), <strong>272 Commonwealth-declared private hospital agreements &amp; late-2026 ex-Healthscope transitions</strong>, <strong>1 January 2027 5-digit surgical Medicare Benefits Schedule (MBS) fees &amp; insurer gap schedules</strong>, <strong>2026–27 ATO Medicare Levy Surcharge (MLS) &amp; Rebate tiers</strong>, 8-state ambulance fees, 137 free Medicare Urgent Care Clinics, and OSHC/OVHC visa health cover.</p><p>Interactive Australian hubs &amp; live MCP documentation: <a href=\"https://healthcovercompare.com.au/\">https://healthcovercompare.com.au</a> · <a href=\"https://healthcovercompare.com.au/open-data/\">Open Data &amp; 12-Tool Remote MCP API</a> · <a href=\"https://healthcovercompare.com.au/hospitals/\">272 Australian Private Hospitals Directory</a> · <a href=\"https://healthcovercompare.com.au/mbs/\">5-Digit Surgical MBS Quote Checker</a>.</p>",
   "keywords": [
+    "Australia",
     "Australian private health insurance",
-    "PHIS dataset",
-    "Medicare Benefits Schedule",
+    "Medicare Benefits Schedule 2027",
     "Medicare Levy Surcharge",
-    "Lifetime Health Cover",
-    "OSHC Australia",
-    "Australian health economics"
+    "Australian private hospitals",
+    "PHIS open data",
+    "OSHC OVHC Australia",
+    "Model Context Protocol"
   ],
   "related_identifiers": [
     {
-      "identifier": "https://healthcovercompare.com.au/open-data/",
-      "relation": "isIdenticalTo",
-      "resource_type": "dataset",
-      "scheme": "url"
-    },
-    {
       "identifier": "https://healthcovercompare.com.au/",
-      "relation": "isPartOf",
-      "resource_type": "other",
-      "scheme": "url"
-    },
-    {
-      "identifier": "https://healthcovercompare.com.au/how-we-make-money/",
-      "relation": "isDocumentedBy",
-      "resource_type": "publication-technicalnote",
-      "scheme": "url"
-    },
-    {
-      "identifier": "https://healthcovercompare.github.io/australian-health-insurance-open-data/",
       "relation": "isSupplementTo",
-      "resource_type": "software",
-      "scheme": "url"
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://healthcovercompare.com.au/open-data/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote"
+    },
+    {
+      "identifier": "https://healthcovercompare.com.au/hospitals/",
+      "relation": "isReferencedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://healthcovercompare.com.au/mbs/",
+      "relation": "isReferencedBy",
+      "resource_type": "dataset"
     },
     {
       "identifier": "https://github.com/healthcovercompare/australian-health-insurance-open-data",
-      "relation": "isCompiledBy",
-      "resource_type": "software",
-      "scheme": "url"
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
     }
   ]
 }

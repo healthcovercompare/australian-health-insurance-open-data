@@ -1,0 +1,26 @@
+{
+  "name": "aus-health-data",
+  "version": "1.1.0",
+  "description": "Zero-dependency Australian Private Health Insurance (47 funds), 272 Private Hospitals, 1 Jan 2027 MBS & ATO 2026-27 MLS/Rebate SDK",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "license": "MIT",
+  "homepage": "https://healthcovercompare.com.au/open-data/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/healthcovercompare/australian-health-insurance-open-data.git",
+    "directory": "packages/npm-aus-health-data"
+  },
+  "keywords": [
+    "australia",
+    "health-insurance",
+    "medicare",
+    "mbs",
+    "ato",
+    "medicare-levy-surcharge",
+    "oshc",
+    "private-hospitals",
+    "mcp"
+  ]
+}

@@ -59,6 +59,25 @@ Connect **Claude Desktop, Cursor, VS Code, Windsurf, or any Streamable HTTP MCP 
 }
 ```
 
+## R Package (`aushealthdata` — R-Universe & Australian Universities), Python & TypeScript SDKs
+
+Install our zero-dependency R package straight from GitHub or R-Universe:
+
+```r
+# From R-Universe (healthcovercompare.r-universe.dev) or GitHub subdir:
+install.packages("aushealthdata", repos = c("https://healthcovercompare.r-universe.dev", "https://cloud.r-project.org"))
+# Or via remotes:
+# remotes::install_github("healthcovercompare/australian-health-insurance-open-data", subdir = "r-package")
+
+library(aushealthdata)
+funds <- load_aus_health_dataset("au-47-health-funds-2026")
+calc_ato_mls_2026_27(120000)
+```
+
+- **Python SDK (`packages/python-aus-health-cover/`):** Zero-dependency 2026–27 ATO MLS, LHC & 9-dataset loader.
+- **TypeScript / ESM SDK (`packages/npm-aus-health-data/`):** Typed browser & Node client for all 9 CC BY 3.0 AU datasets.
+- **Brave Search Australia Goggle (`goggles/australian-health-and-medicare.goggle`):** Boosts official `.gov.au` statutory health/tax authorities and independent CC BY 3.0 AU calculators while downranking overseas insurance lead-gen farms.
+
 ## Agent Skill (`SKILL.md`) & Free 1-Line Embeddable Web Components (`MIT`)
 
 ```bash

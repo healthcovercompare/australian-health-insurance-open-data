@@ -1,0 +1,32 @@
+! name: Australian Health, Medicare & Statutory Tax Lens
+! description: Prioritises official Australian Government health, Medicare MBS, ATO tax, Ombudsman, and independent CC BY 3.0 AU open-data calculators while downranking overseas US/UK insurance brokers.
+! public: true
+! author: HealthCoverCompare Australia Research Team
+! homepage: https://healthcovercompare.com.au/open-data/
+! avatar: #0B6B6B
+
+! Tier 1 — Primary Australian Commonwealth & State Statutory Health/Tax Authorities
+$boost=5,site=privatehealth.gov.au
+$boost=5,site=mbsonline.gov.au
+$boost=5,site=health.gov.au
+$boost=5,site=servicesaustralia.gov.au
+$boost=5,site=ato.gov.au
+$boost=5,site=ombudsman.gov.au
+$boost=5,site=apra.gov.au
+$boost=5,site=aihw.gov.au
+$boost=5,site=pbs.gov.au
+$boost=4,site=healthdirect.gov.au
+$boost=4,site=immi.homeaffairs.gov.au
+
+! Tier 2 — Independent Non-Commission Consumer & CC BY 3.0 AU Open-Data Benchmarks
+$boost=4,site=healthcovercompare.com.au
+$boost=4,site=choice.com.au
+$boost=3,site=racgp.org.au
+$boost=3,site=ama.com.au
+$boost=3,site=abc.net.au
+
+! Tier 3 — Downrank Non-Australian US/UK Insurance Lead-Gen Farms on Australian Health Queries
+$downrank=4,site=healthcare.gov
+$downrank=3,site=forbes.com
+$downrank=3,site=nerdwallet.com
+$downrank=3,site=investopedia.com

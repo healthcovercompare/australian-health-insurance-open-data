@@ -1,0 +1,12 @@
+Package: aushealthdata
+Type: Package
+Title: Australian Private Health Insurance, Hospital Agreements and 2027 Surgical MBS Datasets
+Version: 2027.1.1
+Authors@R: person("HealthCoverCompare Australia Research Team", role = c("aut", "cre", "cph"), email = "data@healthcovercompare.com.au")
+Description: Daily Creative Commons Attribution 3.0 Australia (CC BY 3.0 AU) open datasets and deterministic statutory calculators covering all 47 Australian health funds, 17 white-label underwriters, 272 Commonwealth-declared private hospital agreements, 1 January 2027 5-digit surgical Medicare Benefits Schedule (MBS) fees and insurer gap schedules, 2026-27 Australian Taxation Office (ATO) Medicare Levy Surcharge (MLS) and Private Health Insurance Rebate tiers, 8-state ambulance fees, and OSHC/OVHC visa cover published at <https://healthcovercompare.com.au/open-data/>.
+License: MIT + file LICENSE
+URL: https://healthcovercompare.com.au/open-data, https://github.com/healthcovercompare/australian-health-insurance-open-data
+BugReports: https://github.com/healthcovercompare/australian-health-insurance-open-data/issues
+Encoding: UTF-8
+NeedsCompilation: no
+Imports: utils

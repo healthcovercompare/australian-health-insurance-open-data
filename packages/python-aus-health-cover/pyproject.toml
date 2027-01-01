@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aus-health-cover"
+version = "2027.1.1"
+description = "Zero-dependency Australian Private Health Insurance (47 funds), 272 Private Hospitals, 2027 5-Digit MBS & ATO MLS/Rebate toolkit (CC BY 3.0 AU)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "HealthCoverCompare Australia Research Team" }]
+keywords = ["australia", "health-insurance", "medicare", "mbs", "ato", "mls", "oshc", "private-hospitals"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Office/Business :: Financial",
+]
+
+[project.urls]
+Homepage = "https://healthcovercompare.com.au/"
+Open_Data = "https://healthcovercompare.com.au/open-data/"
+Private_Hospitals = "https://healthcovercompare.com.au/hospitals/"
+MBS_2027_Checker = "https://healthcovercompare.com.au/mbs/"
+Repository = "https://github.com/healthcovercompare/australian-health-insurance-open-data"
