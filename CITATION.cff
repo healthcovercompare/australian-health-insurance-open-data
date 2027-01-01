@@ -5,7 +5,7 @@ type: dataset
 authors:
   - name: "HealthCoverCompare Australia Research Team"
     website: "https://healthcovercompare.com.au/"
-repository-code: "https://github.com/contentsirohi-sys/australian-health-insurance-open-data"
+repository-code: "https://github.com/healthcovercompare/australian-health-insurance-open-data"
 url: "https://healthcovercompare.com.au/open-data/"
 license: CC-BY-4.0
 version: "2026-12-31"

@@ -1,9 +1,9 @@
 as_of_date_aest,state,provider,model,resident_emergency_fee,state_subscription_single_aud,state_subscription_family_aud,concession_exempt_in_state
-2026-12-31,NSW,NSW Ambulance,User-Pays (PHI Recommended),$483 + $4.36/km,None,None,"Yes (PCC, HCC, CSHC)"
-2026-12-31,VIC,Ambulance Victoria,State Subscription + PHI,"$1,477 metro / $2,179 regional flat",56.47,112.95,"Yes (PCC, HCC; not CSHC-only)"
-2026-12-31,QLD,Queensland Ambulance Service,State-Funded Free,$0 (State-Funded Australia-wide),0,0,All permanent QLD residents
-2026-12-31,WA,St John WA,User-Pays (PHI Recommended),"$1,309 flat emergency",Country WA only,Country WA only,Free 65+ pensioners; 50% discount 65+ non-pensioners
-2026-12-31,SA,SA Ambulance Service,State Subscription + PHI,"$1,247 + $7.15/km",106,211,Discounted sub ($63.50 single / $126 family)
-2026-12-31,TAS,Ambulance Tasmania,State-Funded Free,$0 in TAS (5 reciprocal states; excl. QLD/SA),0,0,All TAS residents inside TAS
-2026-12-31,ACT,ACT Ambulance Service,User-Pays (PHI Recommended),"$1,180 (+$15/km outside ACT)",None (PHI Levy),None (PHI Levy),Most ACT PCC & HCC holders
-2026-12-31,NT,St John Ambulance NT,State Subscription + PHI,"$1,133 incl. 10km (+$6.50/km)",151,175,Local NT PCC & HCC entitlements
+2027-01-01,NSW,NSW Ambulance,User-Pays (PHI Recommended),$483 + $4.36/km,None,None,"Yes (PCC, HCC, CSHC)"
+2027-01-01,VIC,Ambulance Victoria,State Subscription + PHI,"$1,477 metro / $2,179 regional flat",56.47,112.95,"Yes (PCC, HCC; not CSHC-only)"
+2027-01-01,QLD,Queensland Ambulance Service,State-Funded Free,$0 (State-Funded Australia-wide),0,0,All permanent QLD residents
+2027-01-01,WA,St John WA,User-Pays (PHI Recommended),"$1,309 flat emergency",Country WA only,Country WA only,Free 65+ pensioners; 50% discount 65+ non-pensioners
+2027-01-01,SA,SA Ambulance Service,State Subscription + PHI,"$1,247 + $7.15/km",106,211,Discounted sub ($63.50 single / $126 family)
+2027-01-01,TAS,Ambulance Tasmania,State-Funded Free,$0 in TAS (5 reciprocal states; excl. QLD/SA),0,0,All TAS residents inside TAS
+2027-01-01,ACT,ACT Ambulance Service,User-Pays (PHI Recommended),"$1,180 (+$15/km outside ACT)",None (PHI Levy),None (PHI Levy),Most ACT PCC & HCC holders
+2027-01-01,NT,St John Ambulance NT,State Subscription + PHI,"$1,133 incl. 10km (+$6.50/km)",151,175,Local NT PCC & HCC entitlements

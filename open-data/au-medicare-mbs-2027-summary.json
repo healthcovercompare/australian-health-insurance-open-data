@@ -1,5 +1,5 @@
 {
-  "asOfDateAest": "2026-12-31",
+  "asOfDateAest": "2027-01-01",
   "license": "CC-BY-3.0-AU",
   "source": "MBS Online (Jul / Nov 2026 — 90 verified MBS & CDBS rows), Services Australia (1 Jan 2027 Medicare & PBS Safety Nets), Department of Health Jul–Sep 2026 Bulk Billing & All 137 Verified UCC Locations",
   "statutory2027": {
@@ -1425,7 +1425,7 @@
   "count": 90,
   "rows": [
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "23",
@@ -1445,7 +1445,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "36",
@@ -1465,7 +1465,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "44",
@@ -1485,7 +1485,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "3",
@@ -1505,7 +1505,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "91891",
@@ -1525,7 +1525,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "91800",
@@ -1545,7 +1545,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "699",
@@ -1565,7 +1565,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "80010",
@@ -1585,7 +1585,7 @@
       "private_health_status": "extras-alternative-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "80110",
@@ -1605,7 +1605,7 @@
       "private_health_status": "extras-alternative-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "291",
@@ -1625,7 +1625,7 @@
       "private_health_status": "inpatient-only-mental-waiver"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "296",
@@ -1645,7 +1645,7 @@
       "private_health_status": "inpatient-only-mental-waiver"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "304",
@@ -1665,7 +1665,7 @@
       "private_health_status": "inpatient-only-mental-waiver"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "104",
@@ -1685,7 +1685,7 @@
       "private_health_status": "inpatient-surgery-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "105",
@@ -1705,7 +1705,7 @@
       "private_health_status": "inpatient-surgery-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "110",
@@ -1725,7 +1725,7 @@
       "private_health_status": "inpatient-surgery-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "116",
@@ -1745,7 +1745,7 @@
       "private_health_status": "inpatient-surgery-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "10960",
@@ -1765,7 +1765,7 @@
       "private_health_status": "extras-alternative-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "10962",
@@ -1785,7 +1785,7 @@
       "private_health_status": "extras-alternative-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "10954",
@@ -1805,7 +1805,7 @@
       "private_health_status": "extras-alternative-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "63560",
@@ -1825,7 +1825,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "63551",
@@ -1845,7 +1845,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "63554",
@@ -1865,7 +1865,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "55036",
@@ -1885,7 +1885,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "10910",
@@ -1905,7 +1905,7 @@
       "private_health_status": "test-medicare-glasses-extras"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "123",
@@ -1925,7 +1925,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "5020",
@@ -1945,7 +1945,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "5040",
@@ -1965,7 +1965,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "5060",
@@ -1985,7 +1985,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "965",
@@ -2005,7 +2005,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "967",
@@ -2025,7 +2025,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "2715",
@@ -2045,7 +2045,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "2717",
@@ -2065,7 +2065,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "707",
@@ -2085,7 +2085,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "715",
@@ -2105,7 +2105,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "91801",
@@ -2125,7 +2125,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "91802",
@@ -2145,7 +2145,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "91900",
@@ -2165,7 +2165,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "91910",
@@ -2185,7 +2185,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "80000",
@@ -2205,7 +2205,7 @@
       "private_health_status": "extras-alternative-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "91167",
@@ -2225,7 +2225,7 @@
       "private_health_status": "extras-alternative-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "80100",
@@ -2245,7 +2245,7 @@
       "private_health_status": "extras-alternative-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "91170",
@@ -2265,7 +2265,7 @@
       "private_health_status": "extras-alternative-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "80160",
@@ -2285,7 +2285,7 @@
       "private_health_status": "extras-alternative-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "80135",
@@ -2305,7 +2305,7 @@
       "private_health_status": "extras-alternative-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "293",
@@ -2325,7 +2325,7 @@
       "private_health_status": "inpatient-only-mental-waiver"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "300",
@@ -2345,7 +2345,7 @@
       "private_health_status": "inpatient-only-mental-waiver"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "302",
@@ -2365,7 +2365,7 @@
       "private_health_status": "inpatient-only-mental-waiver"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "306",
@@ -2385,7 +2385,7 @@
       "private_health_status": "inpatient-only-mental-waiver"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "91827",
@@ -2405,7 +2405,7 @@
       "private_health_status": "inpatient-only-mental-waiver"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "132",
@@ -2425,7 +2425,7 @@
       "private_health_status": "inpatient-surgery-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "133",
@@ -2445,7 +2445,7 @@
       "private_health_status": "inpatient-surgery-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "10953",
@@ -2465,7 +2465,7 @@
       "private_health_status": "extras-alternative-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "10958",
@@ -2485,7 +2485,7 @@
       "private_health_status": "extras-alternative-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "10964",
@@ -2505,7 +2505,7 @@
       "private_health_status": "extras-alternative-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "10966",
@@ -2525,7 +2525,7 @@
       "private_health_status": "extras-alternative-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "10970",
@@ -2545,7 +2545,7 @@
       "private_health_status": "extras-alternative-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "695",
@@ -2565,7 +2565,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "35503",
@@ -2585,7 +2585,7 @@
       "private_health_status": "inpatient-surgery-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "14206",
@@ -2605,7 +2605,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "30062",
@@ -2625,7 +2625,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "55080",
@@ -2645,7 +2645,7 @@
       "private_health_status": "inpatient-surgery-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "16500",
@@ -2665,7 +2665,7 @@
       "private_health_status": "inpatient-surgery-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "16590",
@@ -2685,7 +2685,7 @@
       "private_health_status": "inpatient-surgery-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "16591",
@@ -2705,7 +2705,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "55707",
@@ -2725,7 +2725,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "55706",
@@ -2745,7 +2745,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "13200",
@@ -2765,7 +2765,7 @@
       "private_health_status": "inpatient-surgery-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "13201",
@@ -2785,7 +2785,7 @@
       "private_health_status": "inpatient-surgery-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "58503",
@@ -2805,7 +2805,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "56001",
@@ -2825,7 +2825,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "56807",
@@ -2845,7 +2845,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "59300",
@@ -2865,7 +2865,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "55070",
@@ -2885,7 +2885,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "12306",
@@ -2905,7 +2905,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "12203",
@@ -2925,7 +2925,7 @@
       "private_health_status": "inpatient-surgery-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "30071",
@@ -2945,7 +2945,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "31365",
@@ -2965,7 +2965,7 @@
       "private_health_status": "inpatient-surgery-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "31361",
@@ -2985,7 +2985,7 @@
       "private_health_status": "inpatient-surgery-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "11714",
@@ -3005,7 +3005,7 @@
       "private_health_status": "prohibited-out-of-hospital"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "30473",
@@ -3025,7 +3025,7 @@
       "private_health_status": "inpatient-surgery-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "32222",
@@ -3045,7 +3045,7 @@
       "private_health_status": "inpatient-surgery-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "42702",
@@ -3065,7 +3065,7 @@
       "private_health_status": "inpatient-surgery-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "10911",
@@ -3085,7 +3085,7 @@
       "private_health_status": "test-medicare-glasses-extras"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "10907",
@@ -3105,7 +3105,7 @@
       "private_health_status": "test-medicare-glasses-extras"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "88011",
@@ -3125,7 +3125,7 @@
       "private_health_status": "cdbs-kids-basic-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "88111",
@@ -3145,7 +3145,7 @@
       "private_health_status": "cdbs-kids-basic-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "88114",
@@ -3165,7 +3165,7 @@
       "private_health_status": "cdbs-kids-basic-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "88121",
@@ -3185,7 +3185,7 @@
       "private_health_status": "cdbs-kids-basic-only"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "NONE-DENTAL",
@@ -3205,7 +3205,7 @@
       "private_health_status": "extras-only-primary"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "mbs_effective_date": "2026-11-01",
       "safety_net_effective_date": "2027-01-01",
       "mbs_item_number": "NONE-AMBULANCE",

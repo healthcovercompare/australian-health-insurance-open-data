@@ -1,11 +1,11 @@
 {
-  "asOfDateAest": "2026-12-31",
+  "asOfDateAest": "2027-01-01",
   "license": "CC-BY-3.0-AU",
   "source": "PrivateHealth.gov.au PHIS & PHIO",
   "count": 17,
   "rows": [
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "fund_code": "AHM",
       "fund_name": "ahm Health Insurance",
       "slug": "ahm",
@@ -25,7 +25,7 @@
       "clearcover_profile_url": "https://healthcovercompare.com.au/funds/ahm/"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "fund_code": "RTH",
       "fund_name": "RT Health",
       "slug": "rt-health",
@@ -45,7 +45,7 @@
       "clearcover_profile_url": "https://healthcovercompare.com.au/funds/rt-health/"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "fund_code": "QAN",
       "fund_name": "Qantas Health Insurance",
       "slug": "qantas-health",
@@ -65,7 +65,7 @@
       "clearcover_profile_url": "https://healthcovercompare.com.au/funds/qantas-health/"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "fund_code": "ING",
       "fund_name": "ING Health Insurance",
       "slug": "ing-health",
@@ -85,7 +85,7 @@
       "clearcover_profile_url": "https://healthcovercompare.com.au/funds/ing-health/"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "fund_code": "AAM",
       "fund_name": "AAMI Health Insurance",
       "slug": "aami-health",
@@ -105,7 +105,7 @@
       "clearcover_profile_url": "https://healthcovercompare.com.au/funds/aami-health/"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "fund_code": "API",
       "fund_name": "Apia Health Insurance",
       "slug": "apia-health",
@@ -125,7 +125,7 @@
       "clearcover_profile_url": "https://healthcovercompare.com.au/funds/apia-health/"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "fund_code": "SUN",
       "fund_name": "Suncorp Health Insurance",
       "slug": "suncorp-health",
@@ -145,7 +145,7 @@
       "clearcover_profile_url": "https://healthcovercompare.com.au/funds/suncorp-health/"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "fund_code": "REA",
       "fund_name": "Real Health Insurance",
       "slug": "real-health",
@@ -165,7 +165,7 @@
       "clearcover_profile_url": "https://healthcovercompare.com.au/funds/real-health/"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "fund_code": "ASN",
       "fund_name": "Australian Seniors Health",
       "slug": "australian-seniors-health",
@@ -185,7 +185,7 @@
       "clearcover_profile_url": "https://healthcovercompare.com.au/funds/australian-seniors-health/"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "fund_code": "PRC",
       "fund_name": "Priceline Health Insurance",
       "slug": "priceline-health",
@@ -205,7 +205,7 @@
       "clearcover_profile_url": "https://healthcovercompare.com.au/funds/priceline-health/"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "fund_code": "GUH",
       "fund_name": "GU Health",
       "slug": "gu-health",
@@ -225,7 +225,7 @@
       "clearcover_profile_url": "https://healthcovercompare.com.au/funds/gu-health/"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "fund_code": "SEU",
       "fund_name": "see-u by HBF",
       "slug": "see-u-by-hbf",
@@ -245,7 +245,7 @@
       "clearcover_profile_url": "https://healthcovercompare.com.au/funds/see-u-by-hbf/"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "fund_code": "FRK",
       "fund_name": "Frank Health Insurance",
       "slug": "frank-health",
@@ -265,7 +265,7 @@
       "clearcover_profile_url": "https://healthcovercompare.com.au/funds/frank-health/"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "fund_code": "ESH",
       "fund_name": "Emergency Services Health",
       "slug": "emergency-services-health",
@@ -285,7 +285,7 @@
       "clearcover_profile_url": "https://healthcovercompare.com.au/funds/emergency-services-health/"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "fund_code": "UNI",
       "fund_name": "UniHealth",
       "slug": "unihealth",
@@ -305,7 +305,7 @@
       "clearcover_profile_url": "https://healthcovercompare.com.au/funds/unihealth/"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "fund_code": "NMH",
       "fund_name": "Nurses & Midwives Health",
       "slug": "nurses-midwives-health",
@@ -325,7 +325,7 @@
       "clearcover_profile_url": "https://healthcovercompare.com.au/funds/nurses-midwives-health/"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "fund_code": "UNH",
       "fund_name": "Union Health",
       "slug": "union-health",

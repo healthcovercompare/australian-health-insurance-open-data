@@ -1,11 +1,11 @@
 {
-  "asOfDateAest": "2026-12-31",
+  "asOfDateAest": "2027-01-01",
   "license": "CC-BY-3.0-AU",
   "source": "Published 2026–27 Australian State & Territory Ambulance Fee Schedules",
   "count": 8,
   "rows": [
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "state": "NSW",
       "provider": "NSW Ambulance",
       "model": "User-Pays (PHI Recommended)",
@@ -15,7 +15,7 @@
       "concession_exempt_in_state": "Yes (PCC, HCC, CSHC)"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "state": "VIC",
       "provider": "Ambulance Victoria",
       "model": "State Subscription + PHI",
@@ -25,7 +25,7 @@
       "concession_exempt_in_state": "Yes (PCC, HCC; not CSHC-only)"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "state": "QLD",
       "provider": "Queensland Ambulance Service",
       "model": "State-Funded Free",
@@ -35,7 +35,7 @@
       "concession_exempt_in_state": "All permanent QLD residents"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "state": "WA",
       "provider": "St John WA",
       "model": "User-Pays (PHI Recommended)",
@@ -45,7 +45,7 @@
       "concession_exempt_in_state": "Free 65+ pensioners; 50% discount 65+ non-pensioners"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "state": "SA",
       "provider": "SA Ambulance Service",
       "model": "State Subscription + PHI",
@@ -55,7 +55,7 @@
       "concession_exempt_in_state": "Discounted sub ($63.50 single / $126 family)"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "state": "TAS",
       "provider": "Ambulance Tasmania",
       "model": "State-Funded Free",
@@ -65,7 +65,7 @@
       "concession_exempt_in_state": "All TAS residents inside TAS"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "state": "ACT",
       "provider": "ACT Ambulance Service",
       "model": "User-Pays (PHI Recommended)",
@@ -75,7 +75,7 @@
       "concession_exempt_in_state": "Most ACT PCC & HCC holders"
     },
     {
-      "as_of_date_aest": "2026-12-31",
+      "as_of_date_aest": "2027-01-01",
       "state": "NT",
       "provider": "St John Ambulance NT",
       "model": "State Subscription + PHI",

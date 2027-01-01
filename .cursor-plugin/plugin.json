@@ -4,6 +4,6 @@
   "description": "Free 12-tool Australian private health insurance, 2026-27 ATO MLS/rebate, Medicare MBS, OSHC visa & surgery cost MCP server.",
   "version": "1.0.0",
   "homepage": "https://healthcovercompare.com.au/",
-  "repository": "https://github.com/contentsirohi-sys/australian-health-insurance-open-data",
+  "repository": "https://github.com/healthcovercompare/australian-health-insurance-open-data",
   "mcp": "../.mcp.json"
 }

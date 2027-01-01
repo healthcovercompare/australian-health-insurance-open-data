@@ -5,7 +5,7 @@
   "description": "Free Australian health insurance (47 funds), ATO MLS, Medicare MBS, OSHC & surgery MCP (12 tools).",
   "websiteUrl": "https://healthcovercompare.com.au",
   "repository": {
-    "url": "https://github.com/contentsirohi-sys/australian-health-insurance-open-data",
+    "url": "https://github.com/healthcovercompare/australian-health-insurance-open-data",
     "source": "github"
   },
   "version": "1.0.0",

@@ -1,11 +1,11 @@
 {
   "profile": "tabular-data-package",
   "name": "australian-health-insurance-and-medicare-open-data",
-  "title": "Australian Private Health Insurance (47 Funds), ATO MLS, Medicare MBS & OSHC Open Datasets",
-  "description": "Derived from official Australian Government Private Health Information Statements (data.gov.au / PrivateHealth.gov.au), PHIO State of the Health Funds, 2026–27 ATO thresholds, MBS Online (Jul / Nov 2026), Services Australia 2027 Medicare & PBS Safety Net thresholds, Department of Health Bulk Billing & 137 UCC directories, state ambulance fee schedules, and published 2026 Australian OSHC/OVHC schedules.",
+  "title": "Australian Private Health Insurance (47 Funds), 272 Private Hospitals, 2027 5-Digit Surgical MBS Gaps, ATO MLS & OSHC Open Datasets",
+  "description": "Derived from official Australian Government PHIS, MBS Online 2027 XML, ATO & PHIO datasets.",
   "homepage": "https://healthcovercompare.com.au/open-data/",
-  "version": "2026-12-31",
-  "created": "2026-12-31",
+  "version": "2027-01-01",
+  "created": "2027-01-01",
   "licenses": [
     {
       "name": "CC-BY-3.0-AU",
@@ -47,9 +47,17 @@
     },
     {
       "name": "au-private-hospital-agreements",
-      "title": "Australian Private Hospital Insurer Agreements Matrix",
-      "description": "Contracted health fund codes for major Australian private acute and day hospitals across states.",
+      "title": "272 Declared Australian Private Hospitals — 47-Fund Agreements & Dec 2026 Healthscope Transitions",
+      "description": "Commonwealth Provider Numbers, contracted health fund codes, operator groups, and late-2026 Healthscope 36-hospital ownership transition statuses across all 8 Australian states and territories.",
       "path": "open-data/au-private-hospital-agreements.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "au-mbs-surgical-gap-2027",
+      "title": "1 January 2027 5-Digit Surgical MBS Fees, Mandatory Hospital Tiers & Insurer Gap Schedules",
+      "description": "133 flagship inpatient surgical MBS items joined with 1 Jan 2027 Schedule Fees, 75% Medicare + 25% fund minimums, Schedule 5 mandatory Bronze/Silver/Gold tiers, Medibank/ahm GapCover rates, and nib 10-fund MediGap dollar schedules.",
+      "path": "open-data/au-mbs-surgical-gap-2027.csv",
       "format": "csv",
       "mediatype": "text/csv"
     },

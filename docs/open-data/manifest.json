@@ -1,8 +1,8 @@
 {
-  "asOfDateAest": "2026-12-31",
+  "asOfDateAest": "2027-01-01",
   "license": "https://creativecommons.org/licenses/by/3.0/au/",
-  "sourceAttribution": "Derived from official Australian Government Private Health Information Statements (data.gov.au / PrivateHealth.gov.au), PHIO State of the Health Funds, 2026–27 ATO thresholds, MBS Online (Jul / Nov 2026), Services Australia 2027 Medicare & PBS Safety Net thresholds, Department of Health Bulk Billing & 137 UCC directories, state ambulance fee schedules, and published 2026 Australian OSHC/OVHC schedules.",
-  "activeOffersCount": 13,
+  "sourceAttribution": "Derived from official Australian Government Private Health Information Statements (data.gov.au / PrivateHealth.gov.au), PHIO State of the Health Funds, 2026–27 ATO thresholds, MBS Online (1 Jan 2027 MBS-XML-20270101.XML), Medibank GapCover & nib 10-Fund MediGap schedules, Services Australia 2027 Medicare & PBS Safety Net thresholds, Department of Health Bulk Billing & 137 UCC directories, state ambulance fee schedules, and published 2026 Australian OSHC/OVHC schedules.",
+  "activeOffersCount": 11,
   "datasets": [
     {
       "id": "au-47-health-funds-2026",
@@ -30,17 +30,25 @@
     },
     {
       "id": "au-private-hospital-agreements",
-      "title": "Australian Private Hospital Insurer Agreements Matrix",
-      "description": "Contracted health fund codes for major Australian private acute and day hospitals across states.",
-      "rowCount": 23,
+      "title": "272 Declared Australian Private Hospitals — 47-Fund Agreements & Dec 2026 Healthscope Transitions",
+      "description": "Commonwealth Provider Numbers, contracted health fund codes, operator groups, and late-2026 Healthscope 36-hospital ownership transition statuses across all 8 Australian states and territories.",
+      "rowCount": 272,
       "csvPath": "/open-data/au-private-hospital-agreements.csv",
       "jsonPath": "/open-data/au-private-hospital-agreements.json"
+    },
+    {
+      "id": "au-mbs-surgical-gap-2027",
+      "title": "1 January 2027 5-Digit Surgical MBS Fees, Mandatory Hospital Tiers & Insurer Gap Schedules",
+      "description": "133 flagship inpatient surgical MBS items joined with 1 Jan 2027 Schedule Fees, 75% Medicare + 25% fund minimums, Schedule 5 mandatory Bronze/Silver/Gold tiers, Medibank/ahm GapCover rates, and nib 10-fund MediGap dollar schedules.",
+      "rowCount": 133,
+      "csvPath": "/open-data/au-mbs-surgical-gap-2027.csv",
+      "jsonPath": "/open-data/au-mbs-surgical-gap-2027.json"
     },
     {
       "id": "au-active-health-insurance-deals",
       "title": "Live Australian Health Insurance Sign-Up Deals, Points & Wait Waivers",
       "description": "Daily-pruned sign-up offers with Year-1 vs. Year-2 split-year flags, hold days, underwriter exclusion group, gift card AUD, and Flights vs. Gift Card points valuations.",
-      "rowCount": 13,
+      "rowCount": 11,
       "csvPath": "/open-data/au-active-health-insurance-deals.csv",
       "jsonPath": "/open-data/au-active-health-insurance-deals.json"
     },

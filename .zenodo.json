@@ -38,13 +38,13 @@
       "scheme": "url"
     },
     {
-      "identifier": "https://contentsirohi-sys.github.io/australian-health-insurance-open-data/",
+      "identifier": "https://healthcovercompare.github.io/australian-health-insurance-open-data/",
       "relation": "isSupplementTo",
       "resource_type": "software",
       "scheme": "url"
     },
     {
-      "identifier": "https://github.com/contentsirohi-sys/australian-health-insurance-open-data",
+      "identifier": "https://github.com/healthcovercompare/australian-health-insurance-open-data",
       "relation": "isCompiledBy",
       "resource_type": "software",
       "scheme": "url"

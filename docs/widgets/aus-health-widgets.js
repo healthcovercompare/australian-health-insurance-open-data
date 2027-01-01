@@ -313,7 +313,7 @@ class MedicareSafetyNet2027 extends HTMLElement {
 
       root.getElementById('out').innerHTML = `
         <div class="res-big">$${gapPerVisit.toFixed(2)} gap/visit (MBS rebate $${sp.rebate.toFixed(2)})</div>
-        <div class="res-sub">${visits} visits annual out-of-pocket: <strong>${fmtAud(netOutOfPocket)}</strong> ${emsnBonus > 0 ? `(after ~${fmtAud(emsnBonus)} 2027 Safety Net payback)` : `(accumulates ${Math.min(100, Math.round((totalGapBefore / threshold) * 100))}% toward $${threshold.toFixed(2)} 2027 EMSN threshold)`}.</div>
+        <div class="res-sub">${visits} visits annual out-of-pocket: <strong>${fmtAud(netOutOfPocket)}</strong> ${emsnBonus > 0 ? `(after ~${fmtAud(emsnBonus)} 2027 Safety Net payback)` : `(accumulates ${Math.min(100, Math.round((totalGapBefore / threshold) * 100))}% toward $${threshold.toLocaleString('en-AU', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} 2027 EMSN threshold)`}.</div>
       `;
     };
 
