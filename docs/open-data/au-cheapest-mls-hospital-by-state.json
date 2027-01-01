@@ -1,5 +1,5 @@
 {
-  "asOfDateAest": "2027-01-01",
+  "asOfDateAest": "2027-01-02",
   "license": "CC-BY-3.0-AU",
   "source": "PrivateHealth.gov.au PHIS & 2026-27 ATO Thresholds",
   "atoFinancialYear": "2026-27",
@@ -7,7 +7,7 @@
   "count": 8,
   "rows": [
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "state": "NSW",
       "fund_code": "FRK",
       "fund_name": "Frank Health Insurance",
@@ -25,7 +25,7 @@
       "savings_vs_105k_mls_aud": 130
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "state": "VIC",
       "fund_code": "FRK",
       "fund_name": "Frank Health Insurance",
@@ -43,7 +43,7 @@
       "savings_vs_105k_mls_aud": 144
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "state": "QLD",
       "fund_code": "FRK",
       "fund_name": "Frank Health Insurance",
@@ -61,7 +61,7 @@
       "savings_vs_105k_mls_aud": 162
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "state": "WA",
       "fund_code": "FRK",
       "fund_name": "Frank Health Insurance",
@@ -79,7 +79,7 @@
       "savings_vs_105k_mls_aud": 236
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "state": "SA",
       "fund_code": "FRK",
       "fund_name": "Frank Health Insurance",
@@ -97,7 +97,7 @@
       "savings_vs_105k_mls_aud": 199
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "state": "TAS",
       "fund_code": "SLK",
       "fund_name": "St.LukesHealth",
@@ -115,7 +115,7 @@
       "savings_vs_105k_mls_aud": 173
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "state": "ACT",
       "fund_code": "FRK",
       "fund_name": "Frank Health Insurance",
@@ -133,7 +133,7 @@
       "savings_vs_105k_mls_aud": 130
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "state": "NT",
       "fund_code": "FRK",
       "fund_name": "Frank Health Insurance",

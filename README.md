@@ -22,7 +22,7 @@ Independent, machine-readable Australian health cover datasets and a **free, zer
 
 ---
 
-## Live Market Snapshot (Updated Daily at 2:00 AM AEST · As of 2027-01-01)
+## Live Market Snapshot (Updated Daily at 2:00 AM AEST · As of 2027-01-02)
 
 ![Cheapest Australian MLS-Exempt Hospital Cover by State](charts/daily-market-pulse.png)
 

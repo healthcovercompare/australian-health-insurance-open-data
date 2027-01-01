@@ -1,6 +1,6 @@
 # HealthCoverCompare — Open Australian Health Insurance Dataset (2026–27)
 
-> Auto-updated daily (AEST: **2027-01-01**) · Derived from official Australian Government PHIS data (CC BY 3.0 AU), PHIO performance benchmarks, and 2026–27 ATO rebate/MLS thresholds.
+> Auto-updated daily (AEST: **2027-01-02**) · Derived from official Australian Government PHIS data (CC BY 3.0 AU), PHIO performance benchmarks, and 2026–27 ATO rebate/MLS thresholds.
 > Live interactive calculators & MCP API: https://healthcovercompare.com.au/open-data/
 
 ## Cheapest Complying MLS Hospital Cover by State (Single, 2026–27 ATO Tier 1 16.079% Rebate for $105k+ MLS Earners)

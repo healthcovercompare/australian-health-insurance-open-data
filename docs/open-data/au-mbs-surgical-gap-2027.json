@@ -1,5 +1,5 @@
 {
-  "asOfDateAest": "2027-01-01",
+  "asOfDateAest": "2027-01-02",
   "license": "CC-BY-3.0-AU",
   "source": {
     "mbsXmlRelease": "MBS-XML-20270101.XML (Department of Health, Disability and Ageing — 1 January 2027 Schedule)",
@@ -11,7 +11,7 @@
   "count": 133,
   "rows": [
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "12203",
       "short_title": "Overnight Attended Inpatient Sleep Study (Polysomnography)",
@@ -31,7 +31,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/12203/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "13200",
       "short_title": "Assisted Reproductive Technology (IVF Cycle Management)",
@@ -51,7 +51,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/13200/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "13209",
       "short_title": "IVF Planning & Management by Specialist",
@@ -71,7 +71,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/13209/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "13212",
       "short_title": "Transvaginal Oocyte (Egg) Retrieval for IVF",
@@ -91,7 +91,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/13212/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "13215",
       "short_title": "Embryo Transfer into Uterus (IVF)",
@@ -111,7 +111,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/13215/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "14224",
       "short_title": "Electroconvulsive Therapy (ECT — Hospital Psychiatric)",
@@ -131,7 +131,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/14224/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "16519",
       "short_title": "Management of Vaginal Labour & Delivery (Private Birth)",
@@ -151,7 +151,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/16519/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "16520",
       "short_title": "Caesarean Section Delivery (Private Hospital Birth)",
@@ -171,7 +171,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/16520/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "16590",
       "short_title": "Planning & Management of Pregnancy (>28 Weeks)",
@@ -191,7 +191,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/16590/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "30296",
       "short_title": "Total Thyroidectomy (Thyroid Gland Removal)",
@@ -211,7 +211,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/30296/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "30299",
       "short_title": "Sentinel Lymph Node Biopsy (Axilla for Breast Cancer)",
@@ -231,7 +231,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/30299/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "30306",
       "short_title": "Hemithyroidectomy (Partial Thyroid Removal)",
@@ -251,7 +251,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/30306/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "30445",
       "short_title": "Laparoscopic Cholecystectomy (Gallbladder Removal)",
@@ -271,7 +271,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/30445/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "30448",
       "short_title": "Laparoscopic Gallbladder Removal with Bile Duct Exploration",
@@ -291,7 +291,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/30448/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "30473",
       "short_title": "Upper GI Gastroscopy / Panendoscopy (Diagnostic)",
@@ -311,7 +311,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/30473/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "30478",
       "short_title": "Gastroscopy with Biopsy or Therapeutic Procedure",
@@ -331,7 +331,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/30478/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "30484",
       "short_title": "ERCP Endoscopic Bile Duct Procedure",
@@ -351,7 +351,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/30484/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "30518",
       "short_title": "Anti-Reflux Fundoplication (Hiatus Hernia Repair)",
@@ -371,7 +371,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/30518/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "30574",
       "short_title": "Appendicectomy (Laparoscopic or Open Appendix Removal)",
@@ -391,7 +391,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/30574/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "30621",
       "short_title": "Umbilical or Epigastric Hernia Repair with Mesh",
@@ -411,7 +411,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/30621/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "30641",
       "short_title": "Incisional or Ventral Abdominal Hernia Repair",
@@ -431,7 +431,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/30641/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "30648",
       "short_title": "Inguinal or Femoral Hernia Repair (Open or Laparoscopic)",
@@ -451,7 +451,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/30648/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "30658",
       "short_title": "Circumcision (Adult or Medical Indication)",
@@ -471,7 +471,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/30658/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "31356",
       "short_title": "Malignant Skin Cancer (BCC/SCC) Surgical Excision",
@@ -491,7 +491,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/31356/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "31363",
       "short_title": "Melanoma Definitive Wide Excision (Face/Neck/Distal)",
@@ -511,7 +511,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/31363/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "31369",
       "short_title": "Melanoma Definitive Wide Excision (Trunk or Limb)",
@@ -531,7 +531,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/31369/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "31500",
       "short_title": "Excision of Benign Breast Lesion",
@@ -551,7 +551,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/31500/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "31512",
       "short_title": "Breast-Conserving Cancer Excision (Wide Local Excision)",
@@ -571,7 +571,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/31512/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "31519",
       "short_title": "Total Mastectomy (Unilateral)",
@@ -591,7 +591,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/31519/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "31572",
       "short_title": "Gastric Bypass Surgery (Roux-en-Y / One-Anastomosis)",
@@ -611,7 +611,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/31572/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "31575",
       "short_title": "Laparoscopic Sleeve Gastrectomy (Gastric Sleeve)",
@@ -631,7 +631,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/31575/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "31584",
       "short_title": "Revision Bariatric Surgery (Reversal or Conversion)",
@@ -651,7 +651,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/31584/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "31587",
       "short_title": "Removal of Gastric Band",
@@ -671,7 +671,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/31587/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "32003",
       "short_title": "Right Hemicolectomy / Large Bowel Resection with Anastomosis",
@@ -691,7 +691,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/32003/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "32024",
       "short_title": "High Anterior Resection of Rectum",
@@ -711,7 +711,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/32024/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "32139",
       "short_title": "Haemorrhoidectomy (Surgical Removal of Haemorrhoids)",
@@ -731,7 +731,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/32139/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "32159",
       "short_title": "Anal Fistula Repair",
@@ -751,7 +751,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/32159/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "32222",
       "short_title": "Diagnostic Colonoscopy (to Caecum)",
@@ -771,7 +771,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/32222/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "32229",
       "short_title": "Colonoscopy with Polypectomy (Polyp Removal)",
@@ -791,7 +791,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/32229/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "32508",
       "short_title": "Varicose Veins Surgical Stripping / Avulsion (1 Leg)",
@@ -811,7 +811,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/32508/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "32520",
       "short_title": "Endovenous Laser Ablation of Varicose Veins",
@@ -831,7 +831,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/32520/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "33500",
       "short_title": "Carotid Endarterectomy (Stroke Prevention)",
@@ -851,7 +851,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/33500/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "35570",
       "short_title": "Anterior or Posterior Pelvic Floor Prolapse Repair",
@@ -871,7 +871,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/35570/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "35599",
       "short_title": "Mid-Urethral Sling for Female Stress Incontinence",
@@ -891,7 +891,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/35599/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "35622",
       "short_title": "Endometrial Ablation for Heavy Menstrual Bleeding",
@@ -911,7 +911,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/35622/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "35631",
       "short_title": "Operative Laparoscopy for Endometriosis or Ovarian Cyst",
@@ -931,7 +931,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/35631/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "35637",
       "short_title": "Diagnostic Laparoscopy (Pelvic / Endometriosis Check)",
@@ -951,7 +951,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/35637/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "35640",
       "short_title": "Hysteroscopy with D&C (Diagnostic or Endometrial)",
@@ -971,7 +971,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/35640/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "35641",
       "short_title": "Excision of Severe Deep Infiltrating Endometriosis",
@@ -991,7 +991,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/35641/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "35653",
       "short_title": "Abdominal Hysterectomy",
@@ -1011,7 +1011,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/35653/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "35657",
       "short_title": "Vaginal Hysterectomy",
@@ -1031,7 +1031,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/35657/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "35717",
       "short_title": "Laparoscopic Ovarian Cystectomy or Oophorectomy",
@@ -1051,7 +1051,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/35717/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "35750",
       "short_title": "Laparoscopic Hysterectomy",
@@ -1071,7 +1071,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/35750/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "36516",
       "short_title": "Radical or Partial Nephrectomy (Kidney Tumour)",
@@ -1091,7 +1091,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/36516/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "36656",
       "short_title": "Ureteroscopy & Laser Lithotripsy of Kidney/Ureteric Stone",
@@ -1111,7 +1111,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/36656/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "36806",
       "short_title": "Ureteric Stent Insertion (JJ Stent)",
@@ -1131,7 +1131,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/36806/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "36812",
       "short_title": "Diagnostic Cystoscopy (Bladder Inspection)",
@@ -1151,7 +1151,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/36812/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "36840",
       "short_title": "Cystoscopy with Bladder Tumour Resection (TURBT)",
@@ -1171,7 +1171,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/36840/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "37203",
       "short_title": "Transurethral Resection of Prostate (TURP)",
@@ -1191,7 +1191,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/37203/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "37207",
       "short_title": "Laser Enucleation / Vaporisation of Prostate (HoLEP/GreenLight)",
@@ -1211,7 +1211,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/37207/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "37210",
       "short_title": "Radical Prostatectomy (Robotic or Laparoscopic)",
@@ -1231,7 +1231,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/37210/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "37219",
       "short_title": "Transperineal Prostate Biopsy",
@@ -1251,7 +1251,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/37219/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "37623",
       "short_title": "Vasectomy (Male Sterilisation Procedure)",
@@ -1271,7 +1271,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/37623/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "38244",
       "short_title": "Selective Coronary Angiography (Heart Catheterisation)",
@@ -1291,7 +1291,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/38244/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "38287",
       "short_title": "Catheter Ablation for Atrial Fibrillation (AF)",
@@ -1311,7 +1311,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/38287/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "38307",
       "short_title": "Coronary Angioplasty & Stent Insertion (PCI, 1 Vessel)",
@@ -1331,7 +1331,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/38307/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "38353",
       "short_title": "Permanent Cardiac Pacemaker Insertion",
@@ -1351,7 +1351,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/38353/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "38461",
       "short_title": "Transcatheter Mitral Heart Valve Repair (TMVr)",
@@ -1371,7 +1371,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/38461/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "38495",
       "short_title": "TAVI (Transcatheter Aortic Valve Implantation)",
@@ -1391,7 +1391,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/38495/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "38502",
       "short_title": "Coronary Artery Bypass Graft Surgery (CABG)",
@@ -1411,7 +1411,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/38502/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "39013",
       "short_title": "Epidural or Facet Joint Injection Under Imaging",
@@ -1431,7 +1431,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/39013/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "39138",
       "short_title": "Spinal Cord Neurostimulator Implant (Pain Device)",
@@ -1451,7 +1451,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/39138/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "39331",
       "short_title": "Carpal Tunnel Release (Decompression of Median Nerve)",
@@ -1471,7 +1471,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/39331/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "39710",
       "short_title": "Craniotomy for Intracranial Brain Tumour Resection",
@@ -1491,7 +1491,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/39710/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "39712",
       "short_title": "Transcranial Meningioma or Pituitary Tumour Resection",
@@ -1511,7 +1511,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/39712/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "41527",
       "short_title": "Myringoplasty (Eardrum Perforation Repair)",
@@ -1531,7 +1531,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/41527/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "41617",
       "short_title": "Cochlear Implant Surgery (Implantation of Hearing Device)",
@@ -1551,7 +1551,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/41617/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "41632",
       "short_title": "Grommets Insertion (Middle Ear Ventilation Tube, Unilateral)",
@@ -1571,7 +1571,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/41632/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "41671",
       "short_title": "Septoplasty (Nasal Septum Reconstruction)",
@@ -1591,7 +1591,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/41671/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "41698",
       "short_title": "Submucous Resection / Reduction of Nasal Turbinates",
@@ -1611,7 +1611,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/41698/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "41702",
       "short_title": "Functional Endoscopic Sinus Surgery (FESS, Unilateral)",
@@ -1631,7 +1631,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/41702/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "41703",
       "short_title": "Bilateral Functional Endoscopic Sinus Surgery (FESS)",
@@ -1651,7 +1651,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/41703/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "41786",
       "short_title": "Tonsillectomy (Adult or Adolescent 12+ Years)",
@@ -1671,7 +1671,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/41786/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "41789",
       "short_title": "Tonsillectomy (Child Under 12 Years)",
@@ -1691,7 +1691,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/41789/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "41801",
       "short_title": "Adenoidectomy (Removal of Adenoids)",
@@ -1711,7 +1711,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/41801/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "42590",
       "short_title": "Strabismus (Squint) Eye Muscle Correction",
@@ -1731,7 +1731,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/42590/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "42686",
       "short_title": "Pterygium Excision with Conjunctival Autograft",
@@ -1751,7 +1751,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/42686/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "42702",
       "short_title": "Cataract Extraction & Intraocular Lens Implant",
@@ -1771,7 +1771,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/42702/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "42705",
       "short_title": "Complex Cataract Surgery with Iris/Capsular Support",
@@ -1791,7 +1791,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/42705/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "42725",
       "short_title": "Pars Plana Vitrectomy (Retinal Surgery)",
@@ -1811,7 +1811,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/42725/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "42746",
       "short_title": "Trabeculectomy Glaucoma Filtration Surgery",
@@ -1831,7 +1831,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/42746/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "42773",
       "short_title": "Retinal Detachment Repair",
@@ -1851,7 +1851,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/42773/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "43038",
       "short_title": "Intravitreal Eye Injection (Macular Degeneration)",
@@ -1871,7 +1871,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/43038/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "45206",
       "short_title": "Local Skin Flap Repair on Face, Nose, Eyelid or Ear",
@@ -1891,7 +1891,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/45206/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "45451",
       "short_title": "Full-Thickness Skin Graft Repair",
@@ -1911,7 +1911,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/45451/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "45527",
       "short_title": "Breast Reconstruction with Implant or Tissue Expander",
@@ -1931,7 +1931,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/45527/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "45530",
       "short_title": "Breast Reduction Mammaplasty (Medically Necessary)",
@@ -1951,7 +1951,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/45530/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "45587",
       "short_title": "Abdominoplasty After Massive Weight Loss (Medical)",
@@ -1971,7 +1971,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/45587/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "45617",
       "short_title": "Upper Eyelid Blepharoplasty (Visual Field Obstruction)",
@@ -1991,7 +1991,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/45617/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "46363",
       "short_title": "Trigger Finger Tendon Sheath Release",
@@ -2011,7 +2011,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/46363/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "47364",
       "short_title": "Distal Radius Wrist Fracture Plate Fixation",
@@ -2031,7 +2031,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/47364/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "47566",
       "short_title": "Open Reduction & Internal Fixation of Ankle Fracture",
@@ -2051,7 +2051,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/47566/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "47921",
       "short_title": "Removal of Orthopaedic Plate, Rod or Screws",
@@ -2071,7 +2071,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/47921/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "48906",
       "short_title": "Arthroscopic Rotator Cuff Repair of Shoulder",
@@ -2091,7 +2091,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/48906/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "48909",
       "short_title": "Open or Arthroscopic Shoulder Decompression & Repair",
@@ -2111,7 +2111,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/48909/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "48918",
       "short_title": "Total Shoulder Replacement (Anatomic or Reverse)",
@@ -2131,7 +2131,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/48918/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "48951",
       "short_title": "Shoulder Arthroscopy & Labral Stabilisation",
@@ -2151,7 +2151,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/48951/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "49315",
       "short_title": "Partial Hip Replacement (Hemiarthroplasty)",
@@ -2171,7 +2171,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/49315/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "49318",
       "short_title": "Total Hip Replacement (Unilateral Arthroplasty)",
@@ -2191,7 +2191,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/49318/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "49319",
       "short_title": "Bilateral Total Hip Replacement (Both Hips)",
@@ -2211,7 +2211,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/49319/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "49372",
       "short_title": "Revision Hip Replacement (Head or Liner Exchange)",
@@ -2231,7 +2231,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/49372/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "49374",
       "short_title": "Revision Hip Replacement (Acetabular Cup & Head Exchange)",
@@ -2251,7 +2251,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/49374/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "49517",
       "short_title": "Partial / Unicompartmental Knee Replacement",
@@ -2271,7 +2271,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/49517/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "49518",
       "short_title": "Total Knee Replacement (Unilateral Arthroplasty)",
@@ -2291,7 +2291,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/49518/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "49521",
       "short_title": "Total Knee Replacement (Complex / Severe Deformity)",
@@ -2311,7 +2311,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/49521/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "49524",
       "short_title": "Bilateral Total Knee Replacement (Both Knees)",
@@ -2331,7 +2331,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/49524/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "49527",
       "short_title": "Revision Total Knee Replacement",
@@ -2351,7 +2351,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/49527/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "49542",
       "short_title": "ACL Knee Reconstruction (Anterior Cruciate Ligament)",
@@ -2371,7 +2371,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/49542/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "49544",
       "short_title": "Multi-Ligament Knee Reconstruction",
@@ -2391,7 +2391,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/49544/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "49703",
       "short_title": "Ankle Arthroscopy & Joint Debridement",
@@ -2411,7 +2411,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/49703/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "49715",
       "short_title": "Total Ankle Replacement (Arthroplasty)",
@@ -2431,7 +2431,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/49715/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "49833",
       "short_title": "Bunion Correction Surgery (Hallux Valgus Osteotomy)",
@@ -2451,7 +2451,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/49833/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "51011",
       "short_title": "Spinal Decompression / Laminectomy (1 Segment)",
@@ -2471,7 +2471,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/51011/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "51012",
       "short_title": "Spinal Decompression / Laminectomy (2 Segments)",
@@ -2491,7 +2491,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/51012/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "51020",
       "short_title": "Lumbar Microdiscectomy for Prolapsed Disc",
@@ -2511,7 +2511,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/51020/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "51031",
       "short_title": "Posterolateral Spinal Fusion (1 Segment)",
@@ -2531,7 +2531,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/51031/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "51041",
       "short_title": "Anterior Cervical Discectomy & Spinal Fusion (ACDF)",
@@ -2551,7 +2551,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/51041/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "51300",
       "short_title": "Surgical Assistant Fee (Operations with MBS Fee <= $668.25)",
@@ -2571,7 +2571,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/51300/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "51303",
       "short_title": "Surgical Assistant Fee (20% of Primary MBS Fee > $668.25)",
@@ -2591,7 +2591,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/51303/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "52321",
       "short_title": "Surgical Extraction of Tooth / Root Requiring Flap",
@@ -2611,7 +2611,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/52321/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "52330",
       "short_title": "Surgical Removal of Impacted Tooth in Bone (Wisdom Tooth)",
@@ -2631,7 +2631,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/52330/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "52333",
       "short_title": "Surgical Removal of Impacted Wisdom Tooth with Bone Division",
@@ -2651,7 +2651,7 @@
       "guide_url": "https://healthcovercompare.com.au/mbs/52333/"
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "mbs_effective_date": "2027-01-01",
       "mbs_item_number": "52357",
       "short_title": "Temporomandibular Joint (TMJ) Arthroscopy or Surgery",

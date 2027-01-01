@@ -1,11 +1,11 @@
 {
-  "asOfDateAest": "2027-01-01",
+  "asOfDateAest": "2027-01-02",
   "license": "CC-BY-3.0-AU",
   "source": "HealthCoverCompare Daily Offer Watch & PHIS Underwriter Registry",
   "count": 11,
   "rows": [
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "offer_id": "offer-bupa-6wk-jan27",
       "fund_code": "BUP",
       "fund_name": "Bupa",
@@ -26,10 +26,10 @@
       "eligible_types": "Combined",
       "min_tier": "Any",
       "end_date": "2027-01-02",
-      "days_remaining": 1
+      "days_remaining": 0
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "offer_id": "offer-ahm-6wk-jan27",
       "fund_code": "AHM",
       "fund_name": "ahm Health Insurance",
@@ -50,10 +50,10 @@
       "eligible_types": "Combined|Hospital",
       "min_tier": "Basic+",
       "end_date": "2027-01-03",
-      "days_remaining": 2
+      "days_remaining": 1
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "offer_id": "offer-hcf-5wk-jan27",
       "fund_code": "HCF",
       "fund_name": "HCF",
@@ -74,10 +74,10 @@
       "eligible_types": "Combined|Hospital",
       "min_tier": "Any",
       "end_date": "2027-01-15",
-      "days_remaining": 14
+      "days_remaining": 13
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "offer_id": "offer-frank-4wk-jan27",
       "fund_code": "FRK",
       "fund_name": "Frank Health Insurance",
@@ -98,10 +98,10 @@
       "eligible_types": "Hospital|Combined",
       "min_tier": "Any",
       "end_date": "2027-01-18",
-      "days_remaining": 17
+      "days_remaining": 16
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "offer_id": "offer-nib-6wk-jan27",
       "fund_code": "NIB",
       "fund_name": "nib",
@@ -122,10 +122,10 @@
       "eligible_types": "Combined",
       "min_tier": "Bronze+",
       "end_date": "2027-01-20",
-      "days_remaining": 19
+      "days_remaining": 18
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "offer_id": "offer-westfund-1mo-jan27",
       "fund_code": "WFD",
       "fund_name": "Westfund",
@@ -146,10 +146,10 @@
       "eligible_types": "Combined|Hospital",
       "min_tier": "Any",
       "end_date": "2027-01-25",
-      "days_remaining": 24
+      "days_remaining": 23
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "offer_id": "offer-gmhba-4wk-jan27",
       "fund_code": "GMH",
       "fund_name": "GMHBA",
@@ -170,10 +170,10 @@
       "eligible_types": "Combined|Extras",
       "min_tier": "Any",
       "end_date": "2027-01-31",
-      "days_remaining": 30
+      "days_remaining": 29
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "offer_id": "offer-hif-12wk-split-jan27",
       "fund_code": "HIF",
       "fund_name": "HIF Australia",
@@ -194,10 +194,10 @@
       "eligible_types": "Combined|Hospital",
       "min_tier": "Bronze",
       "end_date": "2027-01-31",
-      "days_remaining": 30
+      "days_remaining": 29
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "offer_id": "offer-medibank-6wk-split-jan27",
       "fund_code": "MBP",
       "fund_name": "Medibank",
@@ -218,10 +218,10 @@
       "eligible_types": "Combined",
       "min_tier": "Bronze",
       "end_date": "2027-01-31",
-      "days_remaining": 30
+      "days_remaining": 29
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "offer_id": "offer-qantas-120k-feb27",
       "fund_code": "QAN",
       "fund_name": "Qantas Health Insurance",
@@ -242,10 +242,10 @@
       "eligible_types": "Combined|Hospital",
       "min_tier": "Basic+",
       "end_date": "2027-02-28",
-      "days_remaining": 58
+      "days_remaining": 57
     },
     {
-      "as_of_date_aest": "2027-01-01",
+      "as_of_date_aest": "2027-01-02",
       "offer_id": "offer-ing-8wk-split-mar27",
       "fund_code": "ING",
       "fund_name": "ING Health Insurance",
@@ -266,7 +266,7 @@
       "eligible_types": "Combined",
       "min_tier": "Bronze",
       "end_date": "2027-03-31",
-      "days_remaining": 89
+      "days_remaining": 88
     }
   ]
 }

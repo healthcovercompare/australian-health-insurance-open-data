@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "aus-health-cover"
-version = "2027.1.1"
+version = "2027.1.2"
 description = "Zero-dependency Australian Private Health Insurance (47 funds), 272 Private Hospitals, 2027 5-Digit MBS & ATO MLS/Rebate toolkit (CC BY 3.0 AU)"
 readme = "README.md"
 requires-python = ">=3.9"

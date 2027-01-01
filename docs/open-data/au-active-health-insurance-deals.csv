@@ -1,12 +1,12 @@
 as_of_date_aest,offer_id,fund_code,fund_name,underwriter_code,structure,title,weeks_free_year1,weeks_free_year2_locked,is_split_year_lockin,hold_days_required,gift_card_aud,points_program,points_amount,points_flight_value_aud,points_giftcard_floor_aud,waives_2_month_extras,waives_6_month_extras,eligible_types,min_tier,end_date,days_remaining
-2027-01-01,offer-bupa-6wk-jan27,BUP,Bupa,BUP,For-Profit,"6 Weeks Free + 50,000 Everyday Rewards Pts + 2 & 6-Mo Waiver",6,0,false,45,0,Everyday Rewards,50000,400,250,true,true,Combined,Any,2027-01-02,1
-2027-01-01,offer-ahm-6wk-jan27,AHM,ahm Health Insurance,MBP,For-Profit,6 Weeks Free + 2 & 6 Month Extras Waits Waived,6,0,false,60,0,None,0,0,0,true,true,Combined|Hospital,Basic+,2027-01-03,2
-2027-01-01,offer-hcf-5wk-jan27,HCF,HCF,HCF,Member-Owned NFP,"5 Weeks Free + 100,000 Flybuys Pts + 2-Month Waiver",5,0,false,90,0,Flybuys,100000,850,500,true,false,Combined|Hospital,Any,2027-01-15,14
-2027-01-01,offer-frank-4wk-jan27,FRK,Frank Health Insurance,GMH,Member-Owned NFP,4 Weeks Free on Any Hospital or Combined,4,0,false,30,0,None,0,0,0,true,false,Hospital|Combined,Any,2027-01-18,17
-2027-01-01,offer-nib-6wk-jan27,NIB,nib,NIB,For-Profit,6 Weeks Free + $250 Digital Gift Card + 2 & 6-Mo Waiver,6,0,false,90,250,None,0,0,0,true,true,Combined,Bronze+,2027-01-20,19
-2027-01-01,offer-westfund-1mo-jan27,WFD,Westfund,WFD,Member-Owned NFP,1 Month Free + 2-Month Waits Waived,4.33,0,false,30,0,None,0,0,0,true,false,Combined|Hospital,Any,2027-01-25,24
-2027-01-01,offer-gmhba-4wk-jan27,GMH,GMHBA,GMH,Member-Owned NFP,4 Weeks Free + Zero 2-Month Waits,4,0,false,30,0,None,0,0,0,true,false,Combined|Extras,Any,2027-01-31,30
-2027-01-01,offer-hif-12wk-split-jan27,HIF,HIF Australia,HIF,Member-Owned NFP,Up to 12 Weeks Free (6 Wks Yr 1 + 6 Wks Yr 2) + 2-Mo Waiver,6,6,true,60,0,None,0,0,0,true,false,Combined|Hospital,Bronze,2027-01-31,30
-2027-01-01,offer-medibank-6wk-split-jan27,MBP,Medibank,MBP,For-Profit,"6 Weeks Free (3 Wks + 3 Wks Yr 2) + 50,000 Live Better Pts",3,3,true,42,0,Live Better,50000,500,400,true,true,Combined,Bronze,2027-01-31,30
-2027-01-01,offer-qantas-120k-feb27,QAN,Qantas Health Insurance,NIB,For-Profit,"Up to 120,000 Qantas Points + 2 & 6-Mo Extras Waiver",0,0,false,180,0,Qantas,120000,1920,552,true,true,Combined|Hospital,Basic+,2027-02-28,58
-2027-01-01,offer-ing-8wk-split-mar27,ING,ING Health Insurance,NIB,For-Profit,8 Weeks Free (4 Wks Yr 1 + 4 Wks Yr 2) + 2 & 6-Mo Waiver,4,4,true,60,0,None,0,0,0,true,true,Combined,Bronze,2027-03-31,89
+2027-01-02,offer-bupa-6wk-jan27,BUP,Bupa,BUP,For-Profit,"6 Weeks Free + 50,000 Everyday Rewards Pts + 2 & 6-Mo Waiver",6,0,false,45,0,Everyday Rewards,50000,400,250,true,true,Combined,Any,2027-01-02,0
+2027-01-02,offer-ahm-6wk-jan27,AHM,ahm Health Insurance,MBP,For-Profit,6 Weeks Free + 2 & 6 Month Extras Waits Waived,6,0,false,60,0,None,0,0,0,true,true,Combined|Hospital,Basic+,2027-01-03,1
+2027-01-02,offer-hcf-5wk-jan27,HCF,HCF,HCF,Member-Owned NFP,"5 Weeks Free + 100,000 Flybuys Pts + 2-Month Waiver",5,0,false,90,0,Flybuys,100000,850,500,true,false,Combined|Hospital,Any,2027-01-15,13
+2027-01-02,offer-frank-4wk-jan27,FRK,Frank Health Insurance,GMH,Member-Owned NFP,4 Weeks Free on Any Hospital or Combined,4,0,false,30,0,None,0,0,0,true,false,Hospital|Combined,Any,2027-01-18,16
+2027-01-02,offer-nib-6wk-jan27,NIB,nib,NIB,For-Profit,6 Weeks Free + $250 Digital Gift Card + 2 & 6-Mo Waiver,6,0,false,90,250,None,0,0,0,true,true,Combined,Bronze+,2027-01-20,18
+2027-01-02,offer-westfund-1mo-jan27,WFD,Westfund,WFD,Member-Owned NFP,1 Month Free + 2-Month Waits Waived,4.33,0,false,30,0,None,0,0,0,true,false,Combined|Hospital,Any,2027-01-25,23
+2027-01-02,offer-gmhba-4wk-jan27,GMH,GMHBA,GMH,Member-Owned NFP,4 Weeks Free + Zero 2-Month Waits,4,0,false,30,0,None,0,0,0,true,false,Combined|Extras,Any,2027-01-31,29
+2027-01-02,offer-hif-12wk-split-jan27,HIF,HIF Australia,HIF,Member-Owned NFP,Up to 12 Weeks Free (6 Wks Yr 1 + 6 Wks Yr 2) + 2-Mo Waiver,6,6,true,60,0,None,0,0,0,true,false,Combined|Hospital,Bronze,2027-01-31,29
+2027-01-02,offer-medibank-6wk-split-jan27,MBP,Medibank,MBP,For-Profit,"6 Weeks Free (3 Wks + 3 Wks Yr 2) + 50,000 Live Better Pts",3,3,true,42,0,Live Better,50000,500,400,true,true,Combined,Bronze,2027-01-31,29
+2027-01-02,offer-qantas-120k-feb27,QAN,Qantas Health Insurance,NIB,For-Profit,"Up to 120,000 Qantas Points + 2 & 6-Mo Extras Waiver",0,0,false,180,0,Qantas,120000,1920,552,true,true,Combined|Hospital,Basic+,2027-02-28,57
+2027-01-02,offer-ing-8wk-split-mar27,ING,ING Health Insurance,NIB,For-Profit,8 Weeks Free (4 Wks Yr 1 + 4 Wks Yr 2) + 2 & 6-Mo Waiver,4,4,true,60,0,None,0,0,0,true,true,Combined,Bronze,2027-03-31,88
